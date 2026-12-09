@@ -1,35 +1,32 @@
 # Virtual Cell Atlas
 
-Virtual Cell Atlas is a bilingual research resource for exploring single-cell methods, original data studies and task-level evaluations. Version 1.6.0 indexes 189 methods, 114 original data studies, 17 tasks and 14 evaluations. Evaluations link to their data, split, metric, results and source.
+Browse single-cell methods by research question and trace reported results to the studies, datasets and evaluation designs behind them. The atlas covers perturbation response, cell-state representation, trajectories, regulatory inference and mechanistic modeling.
 
-**Author and maintainer** · zhang jingcheng · 浙江中医药大学基础医学院
+[Open the atlas](https://voga98.github.io/VirtualCellAtlas/) · [Browse downloads](https://voga98.github.io/VirtualCellAtlas/#release) · [Version 1.6.0 release](https://github.com/Voga98/VirtualCellAtlas/releases/tag/v1.6.0)
 
-## Browse the atlas · 浏览图谱
+| Methods | Original data studies | Research tasks | Task-level evaluations |
+| ---: | ---: | ---: | ---: |
+| 189 | 114 | 17 | 14 |
 
-Use the [online atlas](https://voga98.github.io/VirtualCellAtlas/) or open `docs/index.html` from the extracted release. Select **简体中文** or **English** in the header. The same language selector works online and offline.
+## Explore
 
-- **Database** searches methods, data, tasks and sources.
-- **Research map** traces relationships between published records.
-- **Analysis & evaluation** links each score to its evaluation context and includes the Dynamics Lab.
-- **Resources** provides catalog downloads, split manifests, reproduction guides and version history.
+- **Find a method or dataset.** Search by name, research task, DOI or accession. Detailed method records describe the inputs needed for training and inference. [Database](https://voga98.github.io/VirtualCellAtlas/#database)
+- **Follow the connections.** Trace paths between methods, tasks, data, evaluations and the papers that support them. [Research map](https://voga98.github.io/VirtualCellAtlas/#map)
+- **Read an evaluation.** See what was held out, how performance was measured and where each result came from. [Analysis and evaluation](https://voga98.github.io/VirtualCellAtlas/#analysis)
+- **Explore prediction over time.** Use interactive examples to see how the same snapshots can lead to different forecasts. [Dynamics Lab](https://voga98.github.io/VirtualCellAtlas/#lab)
 
-虚拟细胞图谱收录 189 个方法、114 项原始数据研究、17 个任务和 14 项评估。评估页链接到相应的数据、划分、指标、结果与出处。打开网站或离线版后，在页眉切换简体中文和 English。[中文使用指南](design/使用指南.md)
+The website opens in English by default. Select Simplified Chinese in the header to switch languages.
 
-## Download and reproduce · 下载与复算
+## Download and reproduce
 
-The canonical catalog is [data/catalog.json](data/catalog.json). The [docs directory](docs/) includes the JSON and CSV exports and [SHA-256 file manifest](docs/manifest.json). [Source audit](data/source-audit.json)
+The catalog is available in JSON and CSV with stable record IDs and source links. Download the versioned release and open `docs/index.html` to browse offline. [Catalog](data/catalog.json) · [Source audit](data/source-audit.json) · [File checksums](docs/manifest.json)
 
-The Kang donor benchmark records its input checksums, complete donor split, software and predictor versions, random seed and fold scores. The linear-baseline replay re-aggregates the original authors' scores across four evaluation contexts. Download the pinned inputs and follow the reproduction guides. [English](design/benchmark-reproduction.en.md) · [简体中文](design/基准复现.md)
+The atlas includes a donor-holdout benchmark on the Kang PBMC study and an independent re-aggregation of published linear-baseline scores. The reproduction guide links the pinned inputs and explains how to rerun each analysis. The archive includes the donor split, run record and published-score manifests. [Reproduction guide](design/benchmark-reproduction.en.md) · [Benchmark artifacts](replay/)
 
-## Cite this release · 引用本版本
+<details>
+<summary>Build and validate locally</summary>
 
-zhang jingcheng (2026). *Virtual Cell Atlas* (v1.6.0) [Research dataset and software].
-
-Use the citation metadata for the version you used. Cite the original data and studies alongside the atlas when reporting work based on their records. [Citation metadata](CITATION.cff) · [Version history](CHANGELOG.md) · [Releases](https://github.com/Voga98/VirtualCellAtlas/releases)
-
-## Build and validate · 构建与校验
-
-Use Python 3.11 or 3.12 and Node.js 24. Run the checks from the repository root.
+Use Python 3.11 or 3.12 and Node.js 24. Run these commands from the repository root.
 
 ```sh
 python -m pip install -r requirements-dev.txt
@@ -41,8 +38,14 @@ python scripts/build.py --check
 python tests/test_browser.py
 ```
 
-Run `python scripts/build.py` to regenerate `docs/` after changing a source file. The `main` branch serves that directory on GitHub Pages. [Catalog maintenance](CONTRIBUTING.md) · [GitHub Actions](https://github.com/Voga98/VirtualCellAtlas/actions)
+Run `python scripts/build.py` to regenerate the files in `docs/` after editing a source file. [Catalog maintenance](CONTRIBUTING.md) · [Automated checks](https://github.com/Voga98/VirtualCellAtlas/actions)
 
-## Licenses · 许可证
+</details>
 
-MIT covers original project code. CC BY 4.0 covers the atlas’s original curation and explanatory content. The notices document attributes upstream sources and describes the scope of each license. [MIT license](LICENSE) · [Licenses and source credits](LICENSES.md)
+## Citation and reuse
+
+zhang jingcheng (2026). *Virtual Cell Atlas* (v1.6.0) [Research dataset and software]. GitHub. [Versioned release](https://github.com/Voga98/VirtualCellAtlas/releases/tag/v1.6.0) · [Citation metadata](CITATION.cff) · [Version history](CHANGELOG.md)
+
+Cite the primary studies and datasets you use alongside the atlas. MIT covers the original code, and CC BY 4.0 covers the atlas’s original curation and explanatory content. [Licenses and source credits](LICENSES.md)
+
+<sub>Author and maintainer · zhang jingcheng · School of Basic Medical Sciences, Zhejiang Chinese Medical University</sub>

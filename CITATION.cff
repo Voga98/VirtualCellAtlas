@@ -7,7 +7,7 @@ date-released: "2026-12-09"
 authors:
   - family-names: "zhang"
     given-names: "jingcheng"
-    affiliation: "浙江中医药大学基础医学院"
+    affiliation: "School of Basic Medical Sciences, Zhejiang Chinese Medical University"
 repository-code: "https://github.com/Voga98/VirtualCellAtlas"
 url: "https://voga98.github.io/VirtualCellAtlas/"
 license:

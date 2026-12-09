@@ -4,9 +4,8 @@ const AtlasLocale = (() => {
   const preference = () => {
     try { return localStorage.getItem(key); } catch { return null; }
   };
-  const browser = (navigator.language || '').startsWith('zh') ? 'zh-CN' : 'en';
   const saved = preference();
-  let language = valid(saved) ? saved : browser;
+  let language = valid(saved) ? saved : 'en';
 
   function set(value) {
     if (!valid(value)) return;
