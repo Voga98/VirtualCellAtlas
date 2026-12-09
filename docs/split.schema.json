@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Virtual Cell Atlas split manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "split_id",
+    "dataset_id",
+    "dataset_version",
+    "unit",
+    "source",
+    "completeness",
+    "folds",
+    "training_replayable"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "split_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_id": {
+      "type": "string",
+      "pattern": "^d-[a-z0-9-]+$"
+    },
+    "dataset_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "sha256"
+      ],
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "completeness": {
+      "enum": [
+        "complete",
+        "scored_only"
+      ]
+    },
+    "folds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "seed",
+          "train",
+          "validation",
+          "test"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "seed": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "train": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/members"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "validation": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/members"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "test": {
+            "$ref": "#/$defs/members",
+            "minItems": 1
+          }
+        }
+      }
+    },
+    "training_replayable": {
+      "type": "boolean"
+    }
+  },
+  "$defs": {
+    "members": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

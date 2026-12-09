@@ -1,0 +1,414 @@
+{
+  "kind": "atlas_independent_score_reaggregation",
+  "stages": "Re-aggregate the authors’ released per-condition L2 scores; model runs remain attributed to the source.",
+  "metric": "L2 distance over the source readout features",
+  "aggregation": "Each observed condition-by-fold score receives equal weight. Fold means are descriptive.",
+  "runtime_versions": {
+    "openpyxl": "3.1.5"
+  },
+  "summaries": [
+    {
+      "dataset_id": "d-norman",
+      "evaluation_id": "x-linear-norman",
+      "comparator": "additive_model",
+      "versions": {
+        "publication": "https://doi.org/10.1038/s41592-025-02772-6",
+        "archive": "https://doi.org/10.5281/zenodo.16092690",
+        "file": "perturbation_prediction.xlsx",
+        "sha256": "e097df99adf72d983c63c4e9293c1abf8d10bff2a06c752a1a20644e95b9d591",
+        "table": "Panel A"
+      },
+      "distinct_conditions": 122,
+      "partitions": [
+        "test",
+        "val"
+      ],
+      "results": [
+        {
+          "method": "additive_model",
+          "n_scored_rows": 310,
+          "mean_l2": 2.7658072203116983,
+          "mean_difference_from_comparator": 0.0,
+          "fold_mean_l2": [
+            2.8325739740212184,
+            2.691844466985737,
+            2.840390436851632,
+            2.554521487843428,
+            2.909705735856477
+          ]
+        },
+        {
+          "method": "cpa",
+          "n_scored_rows": 310,
+          "mean_l2": 12.204686794057384,
+          "mean_difference_from_comparator": 9.438879573745686,
+          "fold_mean_l2": [
+            12.526700744673612,
+            12.489094542881023,
+            12.233405568816307,
+            12.110116395641391,
+            11.664116718274594
+          ]
+        },
+        {
+          "method": "gears",
+          "n_scored_rows": 310,
+          "mean_l2": 4.095645145495145,
+          "mean_difference_from_comparator": 1.3298379251834467,
+          "fold_mean_l2": [
+            5.479125465593949,
+            3.5077953773737907,
+            3.8556581699252193,
+            3.5854332083182796,
+            4.050213506264486
+          ]
+        },
+        {
+          "method": "geneformer",
+          "n_scored_rows": 310,
+          "mean_l2": 3.478498146222948,
+          "mean_difference_from_comparator": 0.7126909259112495,
+          "fold_mean_l2": [
+            3.192944398881299,
+            3.1345027562340646,
+            3.2479991182697465,
+            4.240162826583875,
+            3.576881631145754
+          ]
+        },
+        {
+          "method": "no_change",
+          "n_scored_rows": 310,
+          "mean_l2": 5.616485765721633,
+          "mean_difference_from_comparator": 2.8506785454099335,
+          "fold_mean_l2": [
+            5.975803958801124,
+            5.529006842804721,
+            5.5570331410535525,
+            5.517905333602646,
+            5.502679552346118
+          ]
+        },
+        {
+          "method": "scbert",
+          "n_scored_rows": 310,
+          "mean_l2": 4.279259433967726,
+          "mean_difference_from_comparator": 1.5134522136560278,
+          "fold_mean_l2": [
+            4.491852852073767,
+            4.17907963649636,
+            4.311750411290214,
+            4.078734187048231,
+            4.3348800829300576
+          ]
+        },
+        {
+          "method": "scfoundation",
+          "n_scored_rows": 310,
+          "mean_l2": 4.721576700571349,
+          "mean_difference_from_comparator": 1.955769480259651,
+          "fold_mean_l2": [
+            4.2740166166270255,
+            5.029631421361904,
+            4.212913854074526,
+            4.676001222059892,
+            5.4153203887334
+          ]
+        },
+        {
+          "method": "scgpt",
+          "n_scored_rows": 310,
+          "mean_l2": 4.6159470955660495,
+          "mean_difference_from_comparator": 1.8501398752543512,
+          "fold_mean_l2": [
+            4.848117004010028,
+            4.291530570044035,
+            4.356570626020754,
+            4.745029108814177,
+            4.8384881689412556
+          ]
+        },
+        {
+          "method": "uce",
+          "n_scored_rows": 310,
+          "mean_l2": 4.279357206012463,
+          "mean_difference_from_comparator": 1.5135499857007646,
+          "fold_mean_l2": [
+            4.491926990535968,
+            4.179055687431744,
+            4.311220433564133,
+            4.079002099536964,
+            4.335580818993505
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "d-adamson",
+      "evaluation_id": "x-linear-adamson",
+      "comparator": "mean",
+      "versions": {
+        "publication": "https://doi.org/10.1038/s41592-025-02772-6",
+        "archive": "https://doi.org/10.5281/zenodo.16092690",
+        "file": "single_perturbation_prediction.xlsx",
+        "sha256": "09c6c198aff4e8a827064183f9cff13eb6f33e56f1689940527304bf78957efe",
+        "table": "Panel A"
+      },
+      "distinct_conditions": 40,
+      "partitions": [
+        "test",
+        "val"
+      ],
+      "results": [
+        {
+          "method": "gears",
+          "n_scored_rows": 48,
+          "mean_l2": 3.8665874060692516,
+          "mean_difference_from_comparator": -0.06940568525330504,
+          "fold_mean_l2": [
+            4.15231352105441,
+            3.5808612910840925
+          ]
+        },
+        {
+          "method": "geneformer",
+          "n_scored_rows": 48,
+          "mean_l2": 3.9079349193162094,
+          "mean_difference_from_comparator": -0.028058172006347182,
+          "fold_mean_l2": [
+            4.085412344730224,
+            3.7304574939021946
+          ]
+        },
+        {
+          "method": "lpm_selftrained",
+          "n_scored_rows": 48,
+          "mean_l2": 4.08124625538782,
+          "mean_difference_from_comparator": 0.14525316406526384,
+          "fold_mean_l2": [
+            4.131114687758601,
+            4.031377823017039
+          ]
+        },
+        {
+          "method": "mean",
+          "n_scored_rows": 48,
+          "mean_l2": 3.9359930913225565,
+          "mean_difference_from_comparator": 0.0,
+          "fold_mean_l2": [
+            4.131768263644564,
+            3.740217919000548
+          ]
+        },
+        {
+          "method": "scbert",
+          "n_scored_rows": 48,
+          "mean_l2": 3.87818726306859,
+          "mean_difference_from_comparator": -0.05780582825396622,
+          "fold_mean_l2": [
+            4.091705347009199,
+            3.6646691791279804
+          ]
+        },
+        {
+          "method": "scgpt",
+          "n_scored_rows": 48,
+          "mean_l2": 4.950724737389977,
+          "mean_difference_from_comparator": 1.0147316460674207,
+          "fold_mean_l2": [
+            5.013164384830068,
+            4.8882850899498855
+          ]
+        },
+        {
+          "method": "uce",
+          "n_scored_rows": 48,
+          "mean_l2": 3.935894627447652,
+          "mean_difference_from_comparator": -9.846387490449841e-05,
+          "fold_mean_l2": [
+            4.131593160032524,
+            3.74019609486278
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "d-replogle-k562-essential",
+      "evaluation_id": "x-linear-k562",
+      "comparator": "mean",
+      "versions": {
+        "publication": "https://doi.org/10.1038/s41592-025-02772-6",
+        "archive": "https://doi.org/10.5281/zenodo.16092690",
+        "file": "single_perturbation_prediction.xlsx",
+        "sha256": "09c6c198aff4e8a827064183f9cff13eb6f33e56f1689940527304bf78957efe",
+        "table": "Panel A"
+      },
+      "distinct_conditions": 216,
+      "partitions": [
+        "test",
+        "val"
+      ],
+      "results": [
+        {
+          "method": "gears",
+          "n_scored_rows": 262,
+          "mean_l2": 4.0786575037438055,
+          "mean_difference_from_comparator": -0.11483653898597629,
+          "fold_mean_l2": [
+            4.0341090314888675,
+            4.125294185635695
+          ]
+        },
+        {
+          "method": "geneformer",
+          "n_scored_rows": 262,
+          "mean_l2": 4.2358112582388765,
+          "mean_difference_from_comparator": 0.04231721550909395,
+          "fold_mean_l2": [
+            4.187700756260615,
+            4.286176939997368
+          ]
+        },
+        {
+          "method": "lpm_selftrained",
+          "n_scored_rows": 262,
+          "mean_l2": 4.09702778322875,
+          "mean_difference_from_comparator": -0.0964662595010321,
+          "fold_mean_l2": [
+            4.106147887069119,
+            4.087480174520864
+          ]
+        },
+        {
+          "method": "mean",
+          "n_scored_rows": 262,
+          "mean_l2": 4.193494042729782,
+          "mean_difference_from_comparator": 0.0,
+          "fold_mean_l2": [
+            4.147029857583992,
+            4.2421362365542805
+          ]
+        },
+        {
+          "method": "scbert",
+          "n_scored_rows": 262,
+          "mean_l2": 4.191708383563274,
+          "mean_difference_from_comparator": -0.0017856591665084132,
+          "fold_mean_l2": [
+            4.144476835499176,
+            4.241153910442876
+          ]
+        },
+        {
+          "method": "scgpt",
+          "n_scored_rows": 262,
+          "mean_l2": 4.437276525952243,
+          "mean_difference_from_comparator": 0.2437824832224617,
+          "fold_mean_l2": [
+            4.475185539319562,
+            4.397590527583332
+          ]
+        },
+        {
+          "method": "uce",
+          "n_scored_rows": 262,
+          "mean_l2": 4.199545154329617,
+          "mean_difference_from_comparator": 0.006051111599835396,
+          "fold_mean_l2": [
+            4.157059162488257,
+            4.244022677038542
+          ]
+        }
+      ]
+    },
+    {
+      "dataset_id": "d-replogle-rpe",
+      "evaluation_id": "x-linear-rpe",
+      "comparator": "mean",
+      "versions": {
+        "publication": "https://doi.org/10.1038/s41592-025-02772-6",
+        "archive": "https://doi.org/10.5281/zenodo.16092690",
+        "file": "single_perturbation_prediction.xlsx",
+        "sha256": "09c6c198aff4e8a827064183f9cff13eb6f33e56f1689940527304bf78957efe",
+        "table": "Panel A"
+      },
+      "distinct_conditions": 353,
+      "partitions": [
+        "test",
+        "val"
+      ],
+      "results": [
+        {
+          "method": "gears",
+          "n_scored_rows": 413,
+          "mean_l2": 6.11338859471425,
+          "mean_difference_from_comparator": 0.5796801771014704,
+          "fold_mean_l2": [
+            5.502588954762016,
+            6.7452502912165615
+          ]
+        },
+        {
+          "method": "geneformer",
+          "n_scored_rows": 413,
+          "mean_l2": 5.493516139088896,
+          "mean_difference_from_comparator": -0.040192278523884475,
+          "fold_mean_l2": [
+            5.62065688746363,
+            5.3619912269771
+          ]
+        },
+        {
+          "method": "lpm_selftrained",
+          "n_scored_rows": 413,
+          "mean_l2": 5.3901794104994485,
+          "mean_difference_from_comparator": -0.1435290071133315,
+          "fold_mean_l2": [
+            5.550576220222511,
+            5.224251676303175
+          ]
+        },
+        {
+          "method": "mean",
+          "n_scored_rows": 413,
+          "mean_l2": 5.53370841761278,
+          "mean_difference_from_comparator": 0.0,
+          "fold_mean_l2": [
+            5.629624972368476,
+            5.434484395451714
+          ]
+        },
+        {
+          "method": "scbert",
+          "n_scored_rows": 413,
+          "mean_l2": 5.527573139168732,
+          "mean_difference_from_comparator": -0.0061352784440481065,
+          "fold_mean_l2": [
+            5.624510428854122,
+            5.427293184321775
+          ]
+        },
+        {
+          "method": "scgpt",
+          "n_scored_rows": 413,
+          "mean_l2": 5.991378907599463,
+          "mean_difference_from_comparator": 0.45767048998668336,
+          "fold_mean_l2": [
+            5.8310074896368365,
+            6.157280374457352
+          ]
+        },
+        {
+          "method": "uce",
+          "n_scored_rows": 413,
+          "mean_l2": 5.5065398029551265,
+          "mean_difference_from_comparator": -0.02716861465765257,
+          "fold_mean_l2": [
+            5.607949124274144,
+            5.401633608487178
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "split_id": "kang-donor-lodo-v2",
+  "dataset_id": "d-kang-geo-batch2",
+  "dataset_version": "GSE96583 · GSM2560248 and GSM2560249 · source SHA-256 in manifest",
+  "unit": "GEO metadata donor code (ind)",
+  "source": {
+    "publication": "https://doi.org/10.1038/nbt.4042",
+    "accession": "GSE96583",
+    "samples": [
+      "GSM2560248",
+      "GSM2560249"
+    ],
+    "sha256": "e5d41a3248a813f99d68fd5c9eb9773de7f46a83680a67f4a02d683b8955fe80",
+    "inputs": [
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_RAW.tar",
+        "filename": "GSE96583_RAW.tar",
+        "sha256": "e5d41a3248a813f99d68fd5c9eb9773de7f46a83680a67f4a02d683b8955fe80"
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.genes.tsv.gz",
+        "filename": "GSE96583_batch2.genes.tsv.gz",
+        "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca"
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.total.tsne.df.tsv.gz",
+        "filename": "GSE96583_batch2.total.tsne.df.tsv.gz",
+        "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09"
+      }
+    ]
+  },
+  "completeness": "complete",
+  "folds": [
+    {
+      "id": "donor-101",
+      "seed": null,
+      "train": [
+        "1015",
+        "1016",
+        "1039",
+        "107",
+        "1244",
+        "1256",
+        "1488"
+      ],
+      "validation": [],
+      "test": [
+        "101"
+      ]
+    },
+    {
+      "id": "donor-1015",
+      "seed": null,
+      "train": [
+        "101",
+        "1016",
+        "1039",
+        "107",
+        "1244",
+        "1256",
+        "1488"
+      ],
+      "validation": [],
+      "test": [
+        "1015"
+      ]
+    },
+    {
+      "id": "donor-1016",
+      "seed": null,
+      "train": [
+        "101",
+        "1015",
+        "1039",
+        "107",
+        "1244",
+        "1256",
+        "1488"
+      ],
+      "validation": [],
+      "test": [
+        "1016"
+      ]
+    },
+    {
+      "id": "donor-1039",
+      "seed": null,
+      "train": [
+        "101",
+        "1015",
+        "1016",
+        "107",
+        "1244",
+        "1256",
+        "1488"
+      ],
+      "validation": [],
+      "test": [
+        "1039"
+      ]
+    },
+    {
+      "id": "donor-107",
+      "seed": null,
+      "train": [
+        "101",
+        "1015",
+        "1016",
+        "1039",
+        "1244",
+        "1256",
+        "1488"
+      ],
+      "validation": [],
+      "test": [
+        "107"
+      ]
+    },
+    {
+      "id": "donor-1244",
+      "seed": null,
+      "train": [
+        "101",
+        "1015",
+        "1016",
+        "1039",
+        "107",
+        "1256",
+        "1488"
+      ],
+      "validation": [],
+      "test": [
+        "1244"
+      ]
+    },
+    {
+      "id": "donor-1256",
+      "seed": null,
+      "train": [
+        "101",
+        "1015",
+        "1016",
+        "1039",
+        "107",
+        "1244",
+        "1488"
+      ],
+      "validation": [],
+      "test": [
+        "1256"
+      ]
+    },
+    {
+      "id": "donor-1488",
+      "seed": null,
+      "train": [
+        "101",
+        "1015",
+        "1016",
+        "1039",
+        "107",
+        "1244",
+        "1256"
+      ],
+      "validation": [],
+      "test": [
+        "1488"
+      ]
+    }
+  ],
+  "training_replayable": true
+}

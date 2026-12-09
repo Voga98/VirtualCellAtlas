@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "split_id": "source-x-linear-adamson",
+  "dataset_id": "d-adamson",
+  "dataset_version": "adamson",
+  "unit": "Study condition identity",
+  "source": {
+    "publication": "https://doi.org/10.1038/s41592-025-02772-6",
+    "archive": "https://doi.org/10.5281/zenodo.16092690",
+    "file": "single_perturbation_prediction.xlsx",
+    "sha256": "09c6c198aff4e8a827064183f9cff13eb6f33e56f1689940527304bf78957efe",
+    "table": "Panel A"
+  },
+  "completeness": "scored_only",
+  "folds": [
+    {
+      "id": "author-seed-1",
+      "seed": 1,
+      "train": null,
+      "validation": [
+        "DERL2+ctrl",
+        "DNAJC19+ctrl",
+        "EIF2B4+ctrl",
+        "EIF2S1+ctrl",
+        "SEC61A1+ctrl",
+        "SLC39A7+ctrl"
+      ],
+      "test": [
+        "ARHGAP22+ctrl",
+        "BHLHE40+ctrl",
+        "CAD+ctrl",
+        "COPB1+ctrl",
+        "CREB1+ctrl",
+        "DAD1+ctrl",
+        "DDIT3+ctrl",
+        "DDRGK1+ctrl",
+        "DHDDS+ctrl",
+        "EIF2B2+ctrl",
+        "FECH+ctrl",
+        "GNPNAT1+ctrl",
+        "MANF+ctrl",
+        "SAMM50+ctrl",
+        "SRP72+ctrl",
+        "TMED10+ctrl",
+        "TMED2+ctrl",
+        "TTI2+ctrl"
+      ]
+    },
+    {
+      "id": "author-seed-2",
+      "seed": 2,
+      "train": null,
+      "validation": [
+        "COPZ1+ctrl",
+        "DHDDS+ctrl",
+        "GMPPB+ctrl",
+        "SEC63+ctrl",
+        "SLC39A7+ctrl",
+        "SPCS2+ctrl"
+      ],
+      "test": [
+        "BHLHE40+ctrl",
+        "CCND3+ctrl",
+        "DDOST+ctrl",
+        "EIF2B2+ctrl",
+        "EIF2B4+ctrl",
+        "HSPA5+ctrl",
+        "IARS2+ctrl",
+        "MANF+ctrl",
+        "MRGBP+ctrl",
+        "MRPL39+ctrl",
+        "NEDD8+ctrl",
+        "OST4+ctrl",
+        "PSMD4+ctrl",
+        "SRP68+ctrl",
+        "STT3A+ctrl",
+        "TMED2+ctrl",
+        "TTI2+ctrl",
+        "UFL1+ctrl"
+      ]
+    }
+  ],
+  "training_replayable": false
+}

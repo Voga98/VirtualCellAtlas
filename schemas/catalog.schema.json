@@ -1,0 +1,981 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Virtual Cell Atlas catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "papers",
+    "models",
+    "datasets",
+    "tasks",
+    "benchmarks",
+    "evaluations",
+    "evidence"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "version",
+        "date",
+        "status",
+        "coverage",
+        "rules_version",
+        "inputs",
+        "source_counts"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coverage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rules_version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "inputs": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "indexed_methods": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "indexed_distinct_data_resources": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "method_topics": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "dataset_topics": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "distinct_data_resources": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "indexed_methods",
+            "indexed_distinct_data_resources",
+            "method_topics",
+            "dataset_topics",
+            "distinct_data_resources"
+          ]
+        }
+      }
+    },
+    "papers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "doi",
+          "citation",
+          "url",
+          "access",
+          "stage",
+          "checked_on",
+          "pmid"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "doi": {
+            "type": "string",
+            "pattern": "^10\\.\\d{4,9}/\\S+$"
+          },
+          "citation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "access": {
+            "enum": [
+              "full_text",
+              "abstract",
+              "full_text_and_archive",
+              "metadata"
+            ]
+          },
+          "stage": {
+            "type": "string",
+            "minLength": 1
+          },
+          "checked_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "pmid": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[1-9][0-9]+$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "paper_id",
+          "family",
+          "time",
+          "output",
+          "scope",
+          "task_ids",
+          "fit",
+          "use",
+          "optional",
+          "software",
+          "depth",
+          "code"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "paper_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "family": {
+            "type": "string",
+            "minLength": 1
+          },
+          "time": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "output": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "task_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "fit": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-z][a-z0-9-]*$"
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "use": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^[a-z][a-z0-9-]*$"
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "optional": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "software": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "depth": {
+            "enum": [
+              "workflow",
+              "source_index"
+            ]
+          },
+          "code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "paper_id",
+          "accession",
+          "url",
+          "kind",
+          "context",
+          "readout",
+          "design",
+          "unit",
+          "control",
+          "timing",
+          "version",
+          "parent_id",
+          "license",
+          "depth",
+          "source"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "paper_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "accession": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "kind": {
+            "enum": [
+              "Original series",
+              "Study component",
+              "Collection",
+              "Primary repository dataset"
+            ]
+          },
+          "context": {
+            "type": "string",
+            "minLength": 1
+          },
+          "readout": {
+            "type": "string",
+            "minLength": 1
+          },
+          "design": {
+            "type": "string",
+            "minLength": 1
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "control": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "timing": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "parent_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1
+          },
+          "depth": {
+            "enum": [
+              "design",
+              "repository_index"
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "collection_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "collection_version_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "dataset_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "dataset_version_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "schema_version": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "cells": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "date": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "collection_id",
+                  "collection_version_id",
+                  "dataset_id",
+                  "dataset_version_id",
+                  "schema_version",
+                  "cells",
+                  "date"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "estimand",
+          "measurement",
+          "fit_extras",
+          "use_extras"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "estimand": {
+            "type": "string",
+            "minLength": 1
+          },
+          "measurement": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fit_extras": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9-]*$"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "use_extras": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9-]*$"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "benchmarks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "paper_id",
+          "origin",
+          "dataset_ids",
+          "design",
+          "baseline",
+          "finding",
+          "locator",
+          "code"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "paper_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "origin": {
+            "enum": [
+              "independent",
+              "model_authors",
+              "evaluation_authors",
+              "atlas_original"
+            ]
+          },
+          "dataset_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "design": {
+            "type": "string",
+            "minLength": 1
+          },
+          "baseline": {
+            "type": "string",
+            "minLength": 1
+          },
+          "finding": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "evaluations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "benchmark_id",
+          "dataset_id",
+          "task_id",
+          "estimand",
+          "data_slice",
+          "split",
+          "metric",
+          "comparator",
+          "locator",
+          "result_note",
+          "scores",
+          "origin",
+          "artifacts"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "benchmark_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "dataset_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "task_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "estimand": {
+            "type": "string",
+            "minLength": 1
+          },
+          "data_slice": {
+            "type": "string",
+            "minLength": 1
+          },
+          "split": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "unit",
+              "train",
+              "test",
+              "pretraining",
+              "resource"
+            ],
+            "properties": {
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "train": {
+                "type": "string",
+                "minLength": 1
+              },
+              "test": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pretraining": {
+                "type": "string",
+                "minLength": 1
+              },
+              "resource": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https://"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          },
+          "metric": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "scale",
+              "direction",
+              "features",
+              "reference",
+              "aggregation"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "direction": {
+                "enum": [
+                  "Lower is better",
+                  "Higher is better"
+                ]
+              },
+              "features": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1
+              },
+              "aggregation": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "comparator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "result_note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scores": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "model_id",
+                "value",
+                "uncertainty",
+                "model_label",
+                "model_version"
+              ],
+              "properties": {
+                "model_id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "value": {
+                  "type": "number"
+                },
+                "uncertainty": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "model_label": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "model_version": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              }
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "origin": {
+            "enum": [
+              "source_report",
+              "atlas_original"
+            ]
+          },
+          "artifacts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "file": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9.-]+\\.json$"
+                }
+              },
+              "required": [
+                "label",
+                "file"
+              ]
+            }
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "subject_id",
+          "paper_id",
+          "kind",
+          "claim",
+          "scope",
+          "observation",
+          "locator",
+          "task_ids",
+          "related_ids",
+          "checked",
+          "checked_on"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "subject_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "paper_id": {
+            "type": "string",
+            "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "kind": {
+            "enum": [
+              "author_computation",
+              "author_experiment",
+              "independent_evaluation",
+              "theory",
+              "reference",
+              "atlas_evaluation"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "task_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "related_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z]+-[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "checked": {
+            "enum": [
+              "section",
+              "abstract",
+              "run"
+            ]
+          },
+          "checked_on": {
+            "type": "string",
+            "format": "date"
+          }
+        }
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    }
+  }
+}

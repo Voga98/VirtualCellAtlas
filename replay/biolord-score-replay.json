@@ -1,0 +1,46 @@
+{
+  "analysis": "Re-tabulation of published point estimates",
+  "source_url": "https://doi.org/10.1038/s41587-023-02079-x",
+  "source_locator": "Results on genetic perturbation prediction; Supplementary Note 3",
+  "catalog_version": "1.6.0",
+  "calculation": "GEARS minus biolord separately in each reported stratum",
+  "input_resolution": "Two-decimal point estimates in the article text",
+  "paired_strata": [
+    {
+      "evaluation_id": "x-biolord-adamson",
+      "dataset_id": "d-adamson",
+      "holdout": "Unseen single target",
+      "metric": "Normalized MSE",
+      "biolord": 0.37,
+      "gears": 0.47,
+      "difference_gears_minus_biolord": 0.1
+    },
+    {
+      "evaluation_id": "x-biolord-norman-0",
+      "dataset_id": "d-norman",
+      "holdout": "Pair with zero seen components",
+      "metric": "Normalized MSE",
+      "biolord": 0.5,
+      "gears": 0.53,
+      "difference_gears_minus_biolord": 0.03
+    },
+    {
+      "evaluation_id": "x-biolord-norman-1",
+      "dataset_id": "d-norman",
+      "holdout": "Pair with one seen component",
+      "metric": "Normalized MSE",
+      "biolord": 0.35,
+      "gears": 0.39,
+      "difference_gears_minus_biolord": 0.04
+    },
+    {
+      "evaluation_id": "x-biolord-norman-2",
+      "dataset_id": "d-norman",
+      "holdout": "Pair with two seen components",
+      "metric": "Normalized MSE",
+      "biolord": 0.2,
+      "gears": 0.28,
+      "difference_gears_minus_biolord": 0.08
+    }
+  ]
+}

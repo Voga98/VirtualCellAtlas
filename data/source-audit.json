@@ -1,0 +1,2866 @@
+{
+  "date": "2026-12-09",
+  "publication_index": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "method_discovery": "https://github.com/scRNA-tools/scRNA-tools",
+  "data_inventory": "https://api.cellxgene.cziscience.com/curation/v1",
+  "methods": [
+    {
+      "id": "m-src-605d5cd4760848",
+      "doi": "10.1038/s41596-021-00561-x",
+      "pmid": "34172974",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-85eea38aa83449",
+      "doi": "10.1093/bib/bbac324",
+      "pmid": "35998893",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e1e6a81249fd71",
+      "doi": "10.1038/s41592-023-02040-5",
+      "pmid": "37919419",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e7e022039999b8",
+      "doi": "10.1093/bib/bbaf126",
+      "pmid": "40178283",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f1564498b0181d",
+      "doi": "10.1093/bioinformatics/btad278",
+      "pmid": "37086439",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-4dd3b8ebe613bb",
+      "doi": "10.1038/s41467-021-23518-w",
+      "pmid": "34050150",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ddf5a9445f258e",
+      "doi": "10.1016/j.csbj.2022.11.055",
+      "pmid": "36544472",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-88ed3608ca6b12",
+      "doi": "10.1016/j.xcrm.2024.101568",
+      "pmid": "38754419",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6336d944736e53",
+      "doi": "10.1016/j.cels.2025.101245",
+      "pmid": "40187352",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f0f50cbb93b35a",
+      "doi": "10.1038/s41586-022-05688-9",
+      "pmid": "36755098",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-4d5476e0401ba0",
+      "doi": "10.1186/s12916-023-03182-1",
+      "pmid": "38041118",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-5d4adefdd8c56f",
+      "doi": "10.1038/s41592-023-02017-4",
+      "pmid": "37770710",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-9d21fad5524e31",
+      "doi": "10.1038/s41587-020-00803-5",
+      "pmid": "33558698",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-cbdcacc00c0017",
+      "doi": "10.1016/j.cell.2016.11.038",
+      "pmid": "27984732",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-817183adad73c1",
+      "doi": "10.1038/s41467-022-34277-7",
+      "pmid": "36310235",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-409168536957df",
+      "doi": "10.1038/s41467-024-51649-3",
+      "pmid": "39218971",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-2e45447df719e0",
+      "doi": "10.1038/s41556-025-01626-9",
+      "pmid": "40011559",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-36e5f8cee0f1f2",
+      "doi": "10.3389/fbioe.2020.00018",
+      "pmid": "32117910",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-b4852d5de1473e",
+      "doi": "10.1038/s41467-022-33681-3",
+      "pmid": "36241645",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6f62a457854a00",
+      "doi": "10.1038/s41467-018-03214-y",
+      "pmid": "29497036",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-2ce4afe8e9a95e",
+      "doi": "10.1016/j.celrep.2018.05.002",
+      "pmid": "29874578",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-dbb413af976414",
+      "doi": "10.1038/s41467-024-44823-0",
+      "pmid": "38280860",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-162465d3a004dd",
+      "doi": "10.1038/s41587-022-01209-1",
+      "pmid": "35190690",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-42f93b79c21b42",
+      "doi": "10.1093/bioinformatics/btab488",
+      "pmid": "34196686",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-177d6c1502ea02",
+      "doi": "10.1038/s41592-025-02857-2",
+      "pmid": "41145665",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-67759f1df1b13e",
+      "doi": "10.1016/j.csbj.2025.06.047",
+      "pmid": "40687995",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e145de8f9b90d9",
+      "doi": "10.1186/s13059-023-03148-9",
+      "pmid": "38243313",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-7eeb881ddc6f97",
+      "doi": "10.1038/s41592-023-01971-3",
+      "pmid": "37537351",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ad34ea17514d0c",
+      "doi": "10.1016/j.gpb.2020.08.003",
+      "pmid": "33662626",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-035728c3c51b31",
+      "doi": "10.1093/bioinformatics/btx232",
+      "pmid": "28881967",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-1ae757e3041f02",
+      "doi": "10.1093/bioinformatics/btw729",
+      "pmid": "27993778",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-5e6f9b7c286532",
+      "doi": "10.1073/pnas.2119767119",
+      "pmid": "35086932",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ab1ab5f82ad86f",
+      "doi": "10.1038/s41467-023-44173-3",
+      "pmid": "38104156",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-42f8b6635e0b3f",
+      "doi": "10.1093/nar/gkac412",
+      "pmid": "35639499",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-8a8202082ed651",
+      "doi": "10.1186/s13059-017-1269-0",
+      "pmid": "28738873",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-8a9bd32956dca6",
+      "doi": "10.1186/s13059-021-02291-5",
+      "pmid": "33622385",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-158aa1a3e112af",
+      "doi": "10.1093/nar/gkz706",
+      "pmid": "31428793",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-cd5e12ef23c559",
+      "doi": "10.1038/ncomms11988",
+      "pmid": "27356503",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-16e5b22f3f52af",
+      "doi": "10.1038/s41587-023-01887-5",
+      "pmid": "37524958",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6cb665e0cdf6a9",
+      "doi": "10.1371/journal.pcbi.1008094",
+      "pmid": "33939691",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ea056f85384899",
+      "doi": "10.1093/nar/gkab457",
+      "pmid": "34244782",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-939e99d75c5219",
+      "doi": "10.1093/bioinformatics/btac227",
+      "pmid": "35758781",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-0e0bf66a688773",
+      "doi": "10.1016/j.gpb.2020.06.014",
+      "pmid": "33607293",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-dc8d07e3dba719",
+      "doi": "10.1093/bioinformatics/bty058",
+      "pmid": "29415263",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-76fb2075aa3c09",
+      "doi": "10.1186/s13059-025-03679-3",
+      "pmid": "40676652",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-b140642aa9671e",
+      "doi": "10.1038/s41596-018-0058-x",
+      "pmid": "30353175",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-c48f4d502d6ebd",
+      "doi": "10.1038/s41592-023-02060-1",
+      "pmid": "37932398",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-847e6c79bebd47",
+      "doi": "10.1093/bioinformatics/btad267",
+      "pmid": "37387147",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f7081908e894dc",
+      "doi": "10.1093/bioinformatics/btx194",
+      "pmid": "28379368",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6c49ef0df29a4e",
+      "doi": "10.1016/j.compbiolchem.2019.03.013",
+      "pmid": "30947069",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-2adc525c30e711",
+      "doi": "10.3390/biology14060679",
+      "pmid": "40563931",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e7bd85e4dec89e",
+      "doi": "10.1093/bioinformatics/btab831",
+      "pmid": "34888622",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-bc350a72ecb9bc",
+      "doi": "10.1093/nar/gkag072",
+      "pmid": "41657247",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-a5c31d6af9a01a",
+      "doi": "10.1093/bib/bbae283",
+      "pmid": "38856169",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-5b697dced2e047",
+      "doi": "10.1038/s41467-023-44103-3",
+      "pmid": "38123534",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-c72a7c0665271e",
+      "doi": "10.1093/nargab/lqab072",
+      "pmid": "34396096",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-3abad173eba4eb",
+      "doi": "10.1126/sciadv.abf1356",
+      "pmid": "33853780",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-34e629e9ccbc68",
+      "doi": "10.1093/bioinformatics/btad596",
+      "pmid": "37740953",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-633e3f438ef853",
+      "doi": "10.1093/bib/bbab325",
+      "pmid": "34424948",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-da962cb4d96516",
+      "doi": "10.1093/biostatistics/kxae017",
+      "pmid": "38887902",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-3e3d932786dc6d",
+      "doi": "10.1126/sciadv.abl7393",
+      "pmid": "35648859",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-bd348e85304bcb",
+      "doi": "10.1093/bib/bbac424",
+      "pmid": "36168811",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-cb7fe3b65406be",
+      "doi": "10.1089/cmb.2021.0437",
+      "pmid": "35050715",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-53fc6f8e5f15ec",
+      "doi": "10.1093/nar/gkab089",
+      "pmid": "33619563",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-91b34dc2f0f90e",
+      "doi": "10.1093/bioinformatics/btac117",
+      "pmid": "35188184",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-844e840d1d5352",
+      "doi": "10.1016/j.ygeno.2022.110480",
+      "pmid": "36075505",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f560b621b90684",
+      "doi": "10.1016/j.molp.2022.10.016",
+      "pmid": "36307979",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-3fae7f854e6850",
+      "doi": "10.1093/bib/bbaf110",
+      "pmid": "40116657",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ce8af0aedb2645",
+      "doi": "10.1093/bioinformatics/btad592",
+      "pmid": "37740957",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-b09c13c578987c",
+      "doi": "10.1038/s41467-020-18873-z",
+      "pmid": "33024107",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-c7e7534c9b30e5",
+      "doi": "10.1101/gr.251603.119",
+      "pmid": "31992614",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-d7662d6c7dad65",
+      "doi": "10.1016/j.cels.2017.08.014",
+      "pmid": "28957658",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-acbfec27d0c57a",
+      "doi": "10.1093/bioinformatics/btac775",
+      "pmid": "36458905",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-cd1eba13b9f86c",
+      "doi": "10.1038/s41467-021-26682-1",
+      "pmid": "34737291",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-5273afb5a32cea",
+      "doi": "10.1016/j.mex.2022.101778",
+      "pmid": "35855951",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6d466aff7122ec",
+      "doi": "10.1038/s41467-021-25089-2",
+      "pmid": "34362918",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-b3829607ea916e",
+      "doi": "10.1073/pnas.2023070118",
+      "pmid": "33827925",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ae7feb9945042f",
+      "doi": "10.1038/s43018-022-00356-3",
+      "pmid": "35469013",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-67af00863b6dbc",
+      "doi": "10.1093/bioinformatics/btz625",
+      "pmid": "31400197",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-7abb8636860611",
+      "doi": "10.1093/bioinformatics/btad479",
+      "pmid": "37561107",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-8eb56d73c57ef4",
+      "doi": "10.1186/s13059-019-1764-6",
+      "pmid": "31405383",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-8694ad25121f5d",
+      "doi": "10.1093/nar/gkaa314",
+      "pmid": "32379315",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-061b78dcbc1cb5",
+      "doi": "10.1186/s12859-022-04625-x",
+      "pmid": "35313800",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-35ba19469c156a",
+      "doi": "10.1038/s41587-024-02463-1",
+      "pmid": "39592777",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-33eeaf0d0851db",
+      "doi": "10.1073/pnas.2024383118",
+      "pmid": "33658382",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-806211f29e7023",
+      "doi": "10.1186/s13059-021-02561-2",
+      "pmid": "34903266",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-7dcdf79c72aa0c",
+      "doi": "10.1186/s13059-019-1645-z",
+      "pmid": "30866997",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-a2fa63c31791d3",
+      "doi": "10.1186/s13059-021-02556-z",
+      "pmid": "34963480",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e023ce926f85c5",
+      "doi": "10.1093/bioinformatics/bty316",
+      "pmid": "29897414",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-c972f7bd19e188",
+      "doi": "10.1038/s41587-023-01697-9",
+      "pmid": "36879008",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f7d1c76485c7dc",
+      "doi": "10.1093/bib/bbac167",
+      "pmid": "35561293",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-596249a9eac4c9",
+      "doi": "10.1093/bioinformatics/btag334",
+      "pmid": "42178201",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6584c4e4d27d01",
+      "doi": "10.1038/s41467-023-39985-2",
+      "pmid": "37474509",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-8a3cf4016a07c3",
+      "doi": "10.1038/s41592-019-0619-0",
+      "pmid": "31740819",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-0ca3930f0ffcd2",
+      "doi": "10.1093/bioinformatics/btab821",
+      "pmid": "34864918",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6ea321414ead22",
+      "doi": "10.1158/2326-6066.cir-22-0283",
+      "pmid": "37023414",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-5a635f0d5694b2",
+      "doi": "10.1186/s13059-021-02280-8",
+      "pmid": "33602306",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-3365e28cc15413",
+      "doi": "10.1093/bib/bbab122",
+      "pmid": "33839756",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-2e294e238a0418",
+      "doi": "10.1093/bioinformatics/btac140",
+      "pmid": "35253844",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-efd1c2c61ad26c",
+      "doi": "10.1371/journal.pcbi.1008804",
+      "pmid": "33724985",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-988a47c7e3a037",
+      "doi": "10.1093/bioinformatics/btz295",
+      "pmid": "31038689",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-d491279ddead9d",
+      "doi": "10.1016/j.crmeth.2021.100056",
+      "pmid": "35475142",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-4e6e4eb941244d",
+      "doi": "10.1038/s41467-023-44014-3",
+      "pmid": "38092737",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-45d25c9ed5f95e",
+      "doi": "10.1186/s13059-020-02116-x",
+      "pmid": "32767996",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ae88d765ba8912",
+      "doi": "10.1093/bioinformatics/btab250",
+      "pmid": "33974010",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f9c89b7b769ddb",
+      "doi": "10.1038/s41467-023-38333-8",
+      "pmid": "37149682",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e83544822a09fb",
+      "doi": "10.1093/bioinformatics/btz592",
+      "pmid": "31359028",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-19d0fe268992a0",
+      "doi": "10.1016/j.csbj.2021.10.027",
+      "pmid": "34815832",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-3157d0a7e3de90",
+      "doi": "10.1371/journal.pone.0205499",
+      "pmid": "30304022",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-60592faf411bad",
+      "doi": "10.1038/s41587-021-01139-4",
+      "pmid": "35027729",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-c32a6e1f321ef2",
+      "doi": "10.1016/j.isci.2020.101913",
+      "pmid": "33364592",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-53733eeb60e194",
+      "doi": "10.1093/bib/bbad449",
+      "pmid": "38061196",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ec3858f838e01b",
+      "doi": "10.1093/nar/gkz543",
+      "pmid": "31226206",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f3154013561f92",
+      "doi": "10.1093/bib/bbad195",
+      "pmid": "37200157",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-46ab76d65280f0",
+      "doi": "10.1016/j.gpb.2022.04.001",
+      "pmid": "35470070",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-b1c90d60cd876f",
+      "doi": "10.1186/s13073-022-01023-z",
+      "pmid": "35189942",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-42e1a1a96de719",
+      "doi": "10.1186/s12859-019-2951-x",
+      "pmid": "31262249",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-946a0d63c6eb60",
+      "doi": "10.1093/bioadv/vbad029",
+      "pmid": "36998720",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-1032ddca33fbe0",
+      "doi": "10.1093/bib/bbaa339",
+      "pmid": "33249453",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-085027f168173f",
+      "doi": "10.1186/s12864-020-07223-4",
+      "pmid": "33228535",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-d3e712c04e6dd2",
+      "doi": "10.1093/bioinformatics/btab499",
+      "pmid": "34255817",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-d313e61cc24b1d",
+      "doi": "10.1093/bioinformatics/btab840",
+      "pmid": "34935911",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-cd60af4aa131c2",
+      "doi": "10.1016/j.csbj.2022.06.010",
+      "pmid": "35782735",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-dd989a813dcda7",
+      "doi": "10.1038/s41592-020-00979-3",
+      "pmid": "33077966",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-69ebf12b059f4b",
+      "doi": "10.1038/s41467-018-03282-0",
+      "pmid": "29491377",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-6e5fdccddbd10e",
+      "doi": "10.1038/s41598-020-71805-1",
+      "pmid": "32943655",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e80c58e308b96f",
+      "doi": "10.1038/s41588-024-01993-3",
+      "pmid": "39567746",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-cd52c548ec2dab",
+      "doi": "10.1016/j.csbj.2023.07.009",
+      "pmid": "37501705",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-d676abe9576317",
+      "doi": "10.1093/bib/bbab281",
+      "pmid": "34308480",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-c4ece8039375a5",
+      "doi": "10.1093/bib/bbad179",
+      "pmid": "37183449",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f51e5553e7a9c1",
+      "doi": "10.1093/bioinformatics/btac095",
+      "pmid": "35179571",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-557e8c212166a3",
+      "doi": "10.1038/s41467-018-03608-y",
+      "pmid": "29567991",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-844e05e470d915",
+      "doi": "10.1038/s41467-021-24152-2",
+      "pmid": "34168133",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-8e5326e0bed257",
+      "doi": "10.1093/bioinformatics/btab116",
+      "pmid": "33624750",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-c0aef3e77e1e74",
+      "doi": "10.1038/s41467-024-48516-6",
+      "pmid": "38744843",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-2d7992c8b50d90",
+      "doi": "10.1093/bioinformatics/btz351",
+      "pmid": "31510649",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e9a84fbbf7bfd6",
+      "doi": "10.1093/bioinformatics/btz078",
+      "pmid": "30715210",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ef2f3c6d171490",
+      "doi": "10.1093/bioinformatics/btab260",
+      "pmid": "33974008",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-f863101800a6bc",
+      "doi": "10.1093/bioinformatics/btz321",
+      "pmid": "31510652",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-a5eea0683e3980",
+      "doi": "10.1089/cmb.2021.0440",
+      "pmid": "35020490",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-ba0e7ac25c4b90",
+      "doi": "10.1038/s41587-023-01772-1",
+      "pmid": "37169966",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-8995e8eadf3f28",
+      "doi": "10.1038/s41592-025-02651-0",
+      "pmid": "40247122",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e24d2e29d768d8",
+      "doi": "10.1038/s41467-023-43162-w",
+      "pmid": "37980428",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-e797f8838d5f41",
+      "doi": "10.1093/bioinformatics/btab824",
+      "pmid": "34874992",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-cebcb654dc3ef7",
+      "doi": "10.1038/s41467-024-50150-1",
+      "pmid": "39013867",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-5272675c4ea1da",
+      "doi": "10.1093/bioinformatics/btz752",
+      "pmid": "31598633",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    },
+    {
+      "id": "m-src-be3e358dfcaccf",
+      "doi": "10.1186/s13059-017-1305-0",
+      "pmid": "28899397",
+      "checks": [
+        "DOI and title match",
+        "primary abstract matches method topic",
+        "one method and publication identity"
+      ]
+    }
+  ],
+  "data_resources": [
+    {
+      "id": "d-cxg-b1d02f53-187f-4a40-80e3-d3c0646b7752",
+      "collection_id": "67d26b1d-2b78-4489-ac5e-0f33909a76cb",
+      "dataset_id": "b1d02f53-187f-4a40-80e3-d3c0646b7752",
+      "dataset_version_id": "913742a3-9a1b-4fbe-91af-864af7f8c1e6",
+      "doi": "10.1158/0008-5472.can-25-4403",
+      "pmid": "42446905",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-8f3cb9c4-38d5-4b9c-b309-bcccd76d0075",
+      "collection_id": "384e373e-4db1-4605-812f-d9da7cfd246f",
+      "dataset_id": "8f3cb9c4-38d5-4b9c-b309-bcccd76d0075",
+      "dataset_version_id": "b840a9b5-0dbf-4760-969f-8bb73c19b87b",
+      "doi": "10.1002/mco2.71022",
+      "pmid": "42830894",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-01ff5cf0-730f-4ddc-b1be-7b407211f544",
+      "collection_id": "0bebef1a-4607-4584-9070-dacf89a0d635",
+      "dataset_id": "01ff5cf0-730f-4ddc-b1be-7b407211f544",
+      "dataset_version_id": "229e74ee-9b3e-4ab2-bddb-9eccbac85b48",
+      "doi": "10.1186/s40164-025-00740-6",
+      "pmid": "41578368",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-843c1459-e852-429c-9339-17b5760e7716",
+      "collection_id": "9ceda3d2-a55e-4b82-a91a-0190d947459a",
+      "dataset_id": "843c1459-e852-429c-9339-17b5760e7716",
+      "dataset_version_id": "2de4e72b-1a49-457f-a3b7-8664a8bab255",
+      "doi": "10.1016/j.xcrm.2026.102766",
+      "pmid": "42030938",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ca140407-efd4-48e3-a040-524b8a7752cc",
+      "collection_id": "0540ee09-5b45-43ec-9fc1-b9a7fa7f8f53",
+      "dataset_id": "ca140407-efd4-48e3-a040-524b8a7752cc",
+      "dataset_version_id": "2ab4df39-876d-4fdc-af54-0fa5113a54f4",
+      "doi": "10.1038/s41467-026-70751-2",
+      "pmid": "41951588",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-7ee4b15b-b543-4a8f-a602-ab0344729caf",
+      "collection_id": "8a05eaf6-5680-41f2-9be7-eddc383b178a",
+      "dataset_id": "7ee4b15b-b543-4a8f-a602-ab0344729caf",
+      "dataset_version_id": "59caba36-eb74-4d96-94cf-80a695d5dd44",
+      "doi": "10.1038/s41467-025-67643-2",
+      "pmid": "41422272",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-afae4675-434d-4e89-b5ce-2854c9dc38a3",
+      "collection_id": "cee845e3-ec04-4781-9e2a-28734bb4f7ba",
+      "dataset_id": "afae4675-434d-4e89-b5ce-2854c9dc38a3",
+      "dataset_version_id": "c477b5ea-3848-49f2-96a3-bbbcc95a3e14",
+      "doi": "10.1038/s41588-025-02158-6",
+      "pmid": "40229600",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-829a3cd1-a466-49f1-b2e9-d3f6b7f392e2",
+      "collection_id": "1cbfb478-2c7f-4d15-b522-9f74e9fe52a8",
+      "dataset_id": "829a3cd1-a466-49f1-b2e9-d3f6b7f392e2",
+      "dataset_version_id": "d36a3a3d-ef4b-4121-8a08-1b785657f3e6",
+      "doi": "10.1038/s41586-024-08150-0",
+      "pmid": "39478232",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-34f5307e-7b4d-4a48-b68f-2ba844c6414b",
+      "collection_id": "a96133de-e951-4e2d-ace6-59db8b3bfb1d",
+      "dataset_id": "34f5307e-7b4d-4a48-b68f-2ba844c6414b",
+      "dataset_version_id": "5c7bd9b2-5609-4a7a-9445-69ff3f9aaff5",
+      "doi": "10.1038/s41591-024-03215-z",
+      "pmid": "39478111",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-d41f45c1-1b7b-4573-a998-ac5c5acb1647",
+      "collection_id": "efd94500-1fdc-4e28-9e9f-a309d0154e21",
+      "dataset_id": "d41f45c1-1b7b-4573-a998-ac5c5acb1647",
+      "dataset_version_id": "3e1c5296-5c2d-49df-8423-268bcb01f175",
+      "doi": "10.1038/s41590-023-01504-2",
+      "pmid": "37127830",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-965386e9-1e4f-466d-bf59-ebdca4b66b9b",
+      "collection_id": "26b5b4f6-828c-4791-b4a3-abb19e3b1952",
+      "dataset_id": "965386e9-1e4f-466d-bf59-ebdca4b66b9b",
+      "dataset_version_id": "4f515692-9f9c-47db-889d-efc6cffc303d",
+      "doi": "10.1016/j.xcrm.2023.101158",
+      "pmid": "37586321",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-55ca4411-8c7d-4aef-a572-50852e030c05",
+      "collection_id": "1a3b0b02-e68d-4855-9ec8-c5b13703f052",
+      "dataset_id": "55ca4411-8c7d-4aef-a572-50852e030c05",
+      "dataset_version_id": "986e3fb7-b087-442a-8a30-9fe94d28873f",
+      "doi": "10.1111/cas.15979",
+      "pmid": "37792582",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-5d3fc988-765d-48ba-bfb5-151ef2988cac",
+      "collection_id": "7dd599c5-d25d-40c0-b1a6-8789791ca808",
+      "dataset_id": "5d3fc988-765d-48ba-bfb5-151ef2988cac",
+      "dataset_version_id": "6ff7acae-ac81-45f5-9348-94e85a25fe7c",
+      "doi": "10.1002/ctm2.1356",
+      "pmid": "37691350",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-9a64bf99-ebe5-4276-93a8-bee9dff1cd47",
+      "collection_id": "99f1515b-46a2-4bc4-94c3-f62659dc1eb4",
+      "dataset_id": "9a64bf99-ebe5-4276-93a8-bee9dff1cd47",
+      "dataset_version_id": "af5464b2-fd5c-45e1-aae9-daddfd9f3aea",
+      "doi": "10.1016/j.devcel.2022.05.003",
+      "pmid": "35617956",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-cf83c98a-3791-4537-bbde-a719f6d73c13",
+      "collection_id": "10ec9198-584e-4a7e-8a24-4a332915a4ef",
+      "dataset_id": "cf83c98a-3791-4537-bbde-a719f6d73c13",
+      "dataset_version_id": "0607fd1a-a1b1-44e4-82f5-9c6d9f8e68b5",
+      "doi": "10.1182/blood.2021013442",
+      "pmid": "34864916",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-5af90777-6760-4003-9dba-8f945fec6fdf",
+      "collection_id": "f7cecffa-00b4-4560-a29a-8ad626b8ee08",
+      "dataset_id": "5af90777-6760-4003-9dba-8f945fec6fdf",
+      "dataset_version_id": "8784de63-bec2-49ae-b147-8f16108cecce",
+      "doi": "10.1016/j.ccell.2022.11.001",
+      "pmid": "36423636",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-b252b015-b488-4d5c-b16e-968c13e48a2c",
+      "collection_id": "4796c91c-9d8f-4692-be43-347b1727f9d8",
+      "dataset_id": "b252b015-b488-4d5c-b16e-968c13e48a2c",
+      "dataset_version_id": "f8f7f2b0-b8a5-4087-8048-8d3f5b6a49dd",
+      "doi": "10.1038/s41586-022-05496-1",
+      "pmid": "36517593",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-99950e99-2758-41d2-b2c9-643edcdf6d82",
+      "collection_id": "968834a0-1895-40df-8720-666029b3bbac",
+      "dataset_id": "99950e99-2758-41d2-b2c9-643edcdf6d82",
+      "dataset_version_id": "61c4a85a-9897-42c4-9dc4-c3506639854d",
+      "doi": "10.1158/2643-3230.bcd-21-0075",
+      "pmid": "35687817",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-9fddb063-056d-4202-8b8a-4b0ee531d3ce",
+      "collection_id": "dea97145-f712-431c-a223-6b5f565f362a",
+      "dataset_id": "9fddb063-056d-4202-8b8a-4b0ee531d3ce",
+      "dataset_version_id": "a9e2497a-0600-4bbd-8095-0e1271b10b1d",
+      "doi": "10.1038/s41588-021-00911-1",
+      "pmid": "34493872",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-576f193c-75d0-4a11-bd25-8676587e6dc2",
+      "collection_id": "62e8f058-9c37-48bc-9200-e767f318a8ec",
+      "dataset_id": "576f193c-75d0-4a11-bd25-8676587e6dc2",
+      "dataset_version_id": "a9d92e38-9a6e-401b-8484-74bb15122341",
+      "doi": "10.1016/j.ccell.2021.09.008",
+      "pmid": "34653364",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ec6ceff8-c8bc-488d-b6bf-30df2fa92169",
+      "collection_id": "a261413d-835b-4f1e-ab0c-dada55ea6afd",
+      "dataset_id": "ec6ceff8-c8bc-488d-b6bf-30df2fa92169",
+      "dataset_version_id": "d66d154b-5ff6-4b1a-b25e-376cf4784bb7",
+      "doi": "10.1038/s42003-021-02562-8",
+      "pmid": "34497364",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ea01c125-67a7-4bd3-a8b0-e1b53a011b7e",
+      "collection_id": "13d1c580-4b17-4b2e-85c4-75b36917413f",
+      "dataset_id": "ea01c125-67a7-4bd3-a8b0-e1b53a011b7e",
+      "dataset_version_id": "1e6690fa-f74a-4e75-951c-745b6564b666",
+      "doi": "10.1038/s41467-021-23949-5",
+      "pmid": "34162837",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-f641d68a-e877-4bb8-afd7-b8fa3921d461",
+      "collection_id": "7b9ae565-a781-433d-98d4-430394e7802a",
+      "dataset_id": "f641d68a-e877-4bb8-afd7-b8fa3921d461",
+      "dataset_version_id": "3c78889f-cedf-4dc7-9a94-a496e8443355",
+      "doi": "10.1016/j.celrep.2026.117085",
+      "pmid": "41863796",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-781cc817-3fd0-487c-a55a-b47b2786a05d",
+      "collection_id": "92db8a7e-8761-4317-873f-15606c016ce5",
+      "dataset_id": "781cc817-3fd0-487c-a55a-b47b2786a05d",
+      "dataset_version_id": "89a17e6a-bbb0-4a9a-b2b4-3bafd89277a8",
+      "doi": "10.1038/s44318-024-00328-6",
+      "pmid": "39815007",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-98219f72-0f9a-4de9-a859-c81834f24ab1",
+      "collection_id": "4a2c25af-558a-45fc-bc9a-54ec44a1d63f",
+      "dataset_id": "98219f72-0f9a-4de9-a859-c81834f24ab1",
+      "dataset_version_id": "810c9181-f67d-4416-aa69-558cab12e6f1",
+      "doi": "10.1016/j.stemcr.2025.102641",
+      "pmid": "40972587",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-aecc2743-4ff2-4b55-ac8c-a1ff76fc4bb4",
+      "collection_id": "c11009b8-b113-4a99-9890-78b2f9df9d79",
+      "dataset_id": "aecc2743-4ff2-4b55-ac8c-a1ff76fc4bb4",
+      "dataset_version_id": "3fdf264b-40f6-4f5a-b433-bddba1bbebf4",
+      "doi": "10.1016/j.ydbio.2025.08.025",
+      "pmid": "40912448",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-c69fb6cd-fc4d-4216-85cb-8d80e7771786",
+      "collection_id": "73cf6939-3caa-4105-bc57-e073ee885a28",
+      "dataset_id": "c69fb6cd-fc4d-4216-85cb-8d80e7771786",
+      "dataset_version_id": "081fef14-662c-430d-888f-b87a701d86b3",
+      "doi": "10.1165/rcmb.2023-0356ma",
+      "pmid": "38843491",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-43dc52cb-92eb-4256-b3a8-5ef220b3d292",
+      "collection_id": "222e800b-c9cb-4572-831d-48f8c2ef66b9",
+      "dataset_id": "43dc52cb-92eb-4256-b3a8-5ef220b3d292",
+      "dataset_version_id": "ac7034f8-a5d5-4ab7-ac05-06e951f461c8",
+      "doi": "10.1016/j.devcel.2024.01.006",
+      "pmid": "38295793",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-78c62d4e-abf1-405b-bb51-368720814529",
+      "collection_id": "59cd85c5-3b22-4035-b628-2a20810ad54b",
+      "dataset_id": "78c62d4e-abf1-405b-bb51-368720814529",
+      "dataset_version_id": "98ee24fd-6102-4c51-843a-8cf40e6df724",
+      "doi": "10.1038/s41592-024-02172-2",
+      "pmid": "38374263",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ef1a4b05-540c-4f73-8ceb-49dfa800645d",
+      "collection_id": "e9cf4e8d-05ed-4d95-b550-af35ca219390",
+      "dataset_id": "ef1a4b05-540c-4f73-8ceb-49dfa800645d",
+      "dataset_version_id": "d3b2dfdb-e189-4257-8fab-083f7dbea4e3",
+      "doi": "10.3390/cells13231991",
+      "pmid": "39682739",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-de94c504-4b58-4f42-b68d-74a8e4892f0e",
+      "collection_id": "6d203948-a779-4b69-9b3f-1ee1dadc3980",
+      "dataset_id": "de94c504-4b58-4f42-b68d-74a8e4892f0e",
+      "dataset_version_id": "19292dfa-1aa8-43be-966f-4172977141e0",
+      "doi": "10.1016/j.celrep.2023.111994",
+      "pmid": "36732947",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-8dc858b0-b076-4326-94bb-7c2d1cd721a3",
+      "collection_id": "ec329aed-22bc-4d6e-8935-8282dcb1acac",
+      "dataset_id": "8dc858b0-b076-4326-94bb-7c2d1cd721a3",
+      "dataset_version_id": "2ebaaba9-0401-46a8-a242-f44f333ddb0d",
+      "doi": "10.1126/sciimmunol.adf9988",
+      "pmid": "38100545",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-43a1506b-aa9e-46a3-b288-d210f4595ddf",
+      "collection_id": "2d42fb2f-e635-466e-a2f4-9ea34f2e0feb",
+      "dataset_id": "43a1506b-aa9e-46a3-b288-d210f4595ddf",
+      "dataset_version_id": "8dfa9273-352e-4b67-aea0-67a108f39a0f",
+      "doi": "10.1016/j.stem.2022.11.013",
+      "pmid": "36493780",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ab326369-b63c-48d8-8a7f-82ffa0df7002",
+      "collection_id": "e2c257e7-6f79-487c-b81c-39451cd4ab3c",
+      "dataset_id": "ab326369-b63c-48d8-8a7f-82ffa0df7002",
+      "dataset_version_id": "cfd31c69-e4fe-4eb2-a04f-cd955d6ce6f0",
+      "doi": "10.1038/s41586-023-05869-0",
+      "pmid": "36991123",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-3dc61ca1-ce40-46b6-8337-f27260fd9a03",
+      "collection_id": "2d2e2acd-dade-489f-a2da-6c11aa654028",
+      "dataset_id": "3dc61ca1-ce40-46b6-8337-f27260fd9a03",
+      "dataset_version_id": "c961f0d3-15cd-481a-b167-d356ccf6659a",
+      "doi": "10.1016/j.cell.2022.11.005",
+      "pmid": "36493756",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-18e2a8c5-33f7-455e-a58a-b2ba6921db27",
+      "collection_id": "661a402a-2a5a-4c71-9b05-b346c57bc451",
+      "dataset_id": "18e2a8c5-33f7-455e-a58a-b2ba6921db27",
+      "dataset_version_id": "002a804c-cced-43ff-80d0-9a72969fe26c",
+      "doi": "10.1038/s41586-022-04918-4",
+      "pmid": "35794482",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-1a2e3350-28a8-4f49-b33c-5b67ceb001f6",
+      "collection_id": "793fdaec-5067-428a-a9db-ecefe135c945",
+      "dataset_id": "1a2e3350-28a8-4f49-b33c-5b67ceb001f6",
+      "dataset_version_id": "47362a52-4a8c-48ae-8968-00d4e57d1dfc",
+      "doi": "10.1038/s41586-021-03929-x",
+      "pmid": "34588693",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-9968be68-ab65-4a38-9e1a-c9b6abece194",
+      "collection_id": "dfc09a93-bce0-4c77-893d-e153d1b7f9fa",
+      "dataset_id": "9968be68-ab65-4a38-9e1a-c9b6abece194",
+      "dataset_version_id": "00b80c9b-8dbd-45c1-8347-51fbe8bd150e",
+      "doi": "10.1016/j.cell.2021.04.028",
+      "pmid": "34019796",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-f0f0d7c4-3bec-428e-9539-c99d36548d96",
+      "collection_id": "73f82ac8-15cc-4fcd-87f8-5683723fce7f",
+      "dataset_id": "f0f0d7c4-3bec-428e-9539-c99d36548d96",
+      "dataset_version_id": "f8b5c4f4-7ece-4314-9f49-fc254bbd5c71",
+      "doi": "10.1126/science.aba6500",
+      "pmid": "33479125",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-39ed7d98-676d-4b8d-9d0a-0f3b60914ead",
+      "collection_id": "e02201d7-f49f-401f-baf0-1eb1406546c0",
+      "dataset_id": "39ed7d98-676d-4b8d-9d0a-0f3b60914ead",
+      "dataset_version_id": "91431488-6bc7-46b6-8d64-2c4a3ed8194d",
+      "doi": "10.1073/pnas.2023333118",
+      "pmid": "34161264",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-3f32121d-126b-4e8d-9f69-d86502d2a1b1",
+      "collection_id": "7651ac1a-f947-463a-9223-a9e408a41989",
+      "dataset_id": "3f32121d-126b-4e8d-9f69-d86502d2a1b1",
+      "dataset_version_id": "fe96972c-7199-4146-9e03-af518d8916cc",
+      "doi": "10.1038/s41591-021-01586-1",
+      "pmid": "34887578",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-9d5df009-eb76-43a3-b6cd-22017cc53700",
+      "collection_id": "60358420-6055-411d-ba4f-e8ac80682a2e",
+      "dataset_id": "9d5df009-eb76-43a3-b6cd-22017cc53700",
+      "dataset_version_id": "c2d996fe-bd30-4c59-a443-8a3e168bcda7",
+      "doi": "10.1016/j.cell.2020.12.016",
+      "pmid": "33406409",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-cda2c8cd-be1c-42e5-b2cd-162caa1c4ce7",
+      "collection_id": "de13e3e2-23b6-40ed-a413-e9e12d7d3910",
+      "dataset_id": "cda2c8cd-be1c-42e5-b2cd-162caa1c4ce7",
+      "dataset_version_id": "027cb841-f726-45e9-8cea-ac5484c24474",
+      "doi": "10.1126/science.aay3224",
+      "pmid": "32079746",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-11ff73e8-d3e4-4445-9309-477a2c5be6f6",
+      "collection_id": "83ed3be8-4cb9-43e6-9aaa-3fbbf5d1bd3a",
+      "dataset_id": "11ff73e8-d3e4-4445-9309-477a2c5be6f6",
+      "dataset_version_id": "236576af-bcee-4f9b-a405-b45b5a3b744f",
+      "doi": "10.1016/j.immuni.2020.03.019",
+      "pmid": "32304633",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-b46237d1-19c6-4af2-9335-9854634bad16",
+      "collection_id": "17481d16-ee44-49e5-bcf0-28c0780d8c4a",
+      "dataset_id": "b46237d1-19c6-4af2-9335-9854634bad16",
+      "dataset_version_id": "f3e9fca9-ae11-42fa-a081-8ab3ad796367",
+      "doi": "10.1016/j.devcel.2020.11.010",
+      "pmid": "33290721",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-8dc29642-be06-46dc-a289-8075915745d4",
+      "collection_id": "981b0c87-76d0-4edf-b201-58c52b5cd2f0",
+      "dataset_id": "8dc29642-be06-46dc-a289-8075915745d4",
+      "dataset_version_id": "4ba08d3c-0f35-49cc-8958-698576ca052d",
+      "doi": "10.1371/journal.pbio.3000152",
+      "pmid": "30789893",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-d7dcfd8f-2ee7-4385-b9ac-e074c23ed190",
+      "collection_id": "120e86b4-1195-48c5-845b-b98054105eec",
+      "dataset_id": "d7dcfd8f-2ee7-4385-b9ac-e074c23ed190",
+      "dataset_version_id": "4ae88372-a0dc-4f9e-b93a-18ade11be813",
+      "doi": "10.1126/science.aat5031",
+      "pmid": "31604275",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-5bc42b88-bb76-4954-927b-8bb7369adc64",
+      "collection_id": "a9254216-6cd8-4186-b32c-349363777584",
+      "dataset_id": "5bc42b88-bb76-4954-927b-8bb7369adc64",
+      "dataset_version_id": "89350d13-6bd9-4de5-b51c-d915afbeb88f",
+      "doi": "10.1038/s41586-018-0698-6",
+      "pmid": "30429548",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-0bbf93aa-2d3a-420f-95a1-26fe384024cb",
+      "collection_id": "9a71db9e-687f-41f0-b88e-544eb1314ef6",
+      "dataset_id": "0bbf93aa-2d3a-420f-95a1-26fe384024cb",
+      "dataset_version_id": "8e0fcb64-735c-4fcb-a74b-12a3518683d1",
+      "doi": "10.1038/s41467-026-71537-2",
+      "pmid": "41963321",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-cdbff22b-a287-460d-afae-7b497e403491",
+      "collection_id": "0391c84c-d57d-4741-9277-e4d58f9a3d0c",
+      "dataset_id": "cdbff22b-a287-460d-afae-7b497e403491",
+      "dataset_version_id": "b6037d0f-c415-45f7-8d01-0e69407fba9c",
+      "doi": "10.1038/s41467-026-69863-6",
+      "pmid": "41723149",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-5d4415d1-cfcd-4b43-b2b2-138b5afd68af",
+      "collection_id": "3b8b7fec-ed65-4483-9579-9f98f5a93a74",
+      "dataset_id": "5d4415d1-cfcd-4b43-b2b2-138b5afd68af",
+      "dataset_version_id": "45566c3d-0484-4b2b-858b-8aea1783f21f",
+      "doi": "10.1016/j.jcmgh.2025.101665",
+      "pmid": "41115527",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ef0fc6ac-4872-40e1-ab24-e445b19ca6e3",
+      "collection_id": "a7e81820-297d-4086-8123-cc7dde64e495",
+      "dataset_id": "ef0fc6ac-4872-40e1-ab24-e445b19ca6e3",
+      "dataset_version_id": "accd7d2e-d67d-4b91-9ea1-f2d1eee78ebf",
+      "doi": "10.1152/ajpcell.00838.2025",
+      "pmid": "41920776",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-0bf30b02-db97-4560-b9cd-0fe3588892af",
+      "collection_id": "573e2e06-8af0-4d96-bfdd-7d64a4bb9c21",
+      "dataset_id": "0bf30b02-db97-4560-b9cd-0fe3588892af",
+      "dataset_version_id": "0d240f09-c7d4-4420-89ca-376d19663777",
+      "doi": "10.1016/j.xcrm.2026.102651",
+      "pmid": "41794040",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-5f73ada0-d484-42ac-9495-3e237c9796ac",
+      "collection_id": "10d0c48e-0a15-406f-9d5e-40a2dda6e705",
+      "dataset_id": "5f73ada0-d484-42ac-9495-3e237c9796ac",
+      "dataset_version_id": "402d7faf-aeb2-49b6-8593-285839365098",
+      "doi": "10.1016/j.stemcr.2026.103112",
+      "pmid": "42849453",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-fb90c70d-5917-4d03-920b-c78b230b51e5",
+      "collection_id": "e80f5450-0a0f-4312-a728-431d50aeb8fe",
+      "dataset_id": "fb90c70d-5917-4d03-920b-c78b230b51e5",
+      "dataset_version_id": "cf7d5037-4cda-42ef-8375-19f1f3f9deea",
+      "doi": "10.1172/jci.insight.202443",
+      "pmid": "42334867",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-3a8aec06-3309-4d37-b75d-c59f5f6d55a6",
+      "collection_id": "c2879de0-affc-496b-8e2b-f57ed9ec3c34",
+      "dataset_id": "3a8aec06-3309-4d37-b75d-c59f5f6d55a6",
+      "dataset_version_id": "3b8876a1-3652-47b4-833f-ac468b3e4770",
+      "doi": "10.1038/s41380-026-03585-5",
+      "pmid": "42032298",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-9d8e5dca-03a3-457d-b7fb-844c75735c83",
+      "collection_id": "6b701826-37bb-4356-9792-ff41fc4c3161",
+      "dataset_id": "9d8e5dca-03a3-457d-b7fb-844c75735c83",
+      "dataset_version_id": "a2f61ea6-e115-4304-a674-0ce025e98788",
+      "doi": "10.1038/s41467-026-75426-6",
+      "pmid": "42693087",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-43245158-5ae1-4e71-a9a6-67eef49c26bc",
+      "collection_id": "8f17ac63-aaba-44b5-9b78-60f121da4c2f",
+      "dataset_id": "43245158-5ae1-4e71-a9a6-67eef49c26bc",
+      "dataset_version_id": "473452ed-3b89-466a-9610-14eb36cbd12c",
+      "doi": "10.1016/j.xgen.2025.101034",
+      "pmid": "41086809",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-edb69e37-d90e-4189-8e96-02f95881ead8",
+      "collection_id": "962df42d-9675-4d05-bc75-597ec7bf4afb",
+      "dataset_id": "edb69e37-d90e-4189-8e96-02f95881ead8",
+      "dataset_version_id": "644d2ec8-d99c-4571-a94a-0f89cb33b251",
+      "doi": "10.1038/s41467-025-65049-8",
+      "pmid": "41224801",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-c838aec3-03ef-4398-b882-0e3912abfff0",
+      "collection_id": "ced320a1-29f3-47c1-a735-513c7084d508",
+      "dataset_id": "c838aec3-03ef-4398-b882-0e3912abfff0",
+      "dataset_version_id": "f89a12c2-7a3b-415b-ab87-bbc550fe17f4",
+      "doi": "10.1016/j.cell.2025.02.017",
+      "pmid": "40112801",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-4e6eb9d1-5de7-43ac-b931-21995be65c10",
+      "collection_id": "b7140dc4-6a28-4365-9f94-39f917f8ce50",
+      "dataset_id": "4e6eb9d1-5de7-43ac-b931-21995be65c10",
+      "dataset_version_id": "7b0e6dc4-0897-4116-b437-938e7fcd66cd",
+      "doi": "10.1126/sciimmunol.adz8650",
+      "pmid": "41385609",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-cee9b331-3ba0-4461-8bbd-867819d9fc0a",
+      "collection_id": "398e34a9-8736-4b27-a9a7-31a47a67f446",
+      "dataset_id": "cee9b331-3ba0-4461-8bbd-867819d9fc0a",
+      "dataset_version_id": "d589c7d3-04e0-4ab2-b42b-218cbfe1bb7c",
+      "doi": "10.1093/nar/gkae1186",
+      "pmid": "39675380",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-8e5978bd-0e48-4a09-a92d-fa2985059f05",
+      "collection_id": "0e54d4de-44f0-4d50-8649-b5c2bbe8f5d1",
+      "dataset_id": "8e5978bd-0e48-4a09-a92d-fa2985059f05",
+      "dataset_version_id": "ed684fcd-895a-45ac-9053-223b62bb631a",
+      "doi": "10.1016/j.isci.2024.111628",
+      "pmid": "39850354",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-96baf2e0-60c5-48cf-b1d1-cba657851507",
+      "collection_id": "ba84c7ba-8d8c-4720-a76e-3ee37dc89f0b",
+      "dataset_id": "96baf2e0-60c5-48cf-b1d1-cba657851507",
+      "dataset_version_id": "8fbbfb62-cc22-442c-86f6-6e0da6ce16d0",
+      "doi": "10.1038/s41588-024-02048-3",
+      "pmid": "39856219",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-e7bd68ab-df49-44df-9b1e-8486114aeeb5",
+      "collection_id": "69f13fde-a4e8-4a32-8b5d-c657ae2f5e9a",
+      "dataset_id": "e7bd68ab-df49-44df-9b1e-8486114aeeb5",
+      "dataset_version_id": "9050e178-26b3-40d7-aff0-2611693a8012",
+      "doi": "10.1016/j.celrep.2025.115938",
+      "pmid": "40608517",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-46104f0b-9af5-466a-ae0f-56b8dc1969a2",
+      "collection_id": "e9360edf-b0b7-4e01-bce8-e596814f13e7",
+      "dataset_id": "46104f0b-9af5-466a-ae0f-56b8dc1969a2",
+      "dataset_version_id": "dcce49e2-34bb-4615-8476-60c74a26330d",
+      "doi": "10.1038/s41586-025-09686-5",
+      "pmid": "41162704",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-1b350d0a-4535-4879-beb6-1142f3f94947",
+      "collection_id": "cc431242-35ea-41e1-a100-41e0dec2665b",
+      "dataset_id": "1b350d0a-4535-4879-beb6-1142f3f94947",
+      "dataset_version_id": "589324ee-ce60-4295-843f-29a52894a522",
+      "doi": "10.1038/s41590-025-02241-4",
+      "pmid": "40804529",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-a9bedd04-51cb-42ad-83fe-cd749de71f1b",
+      "collection_id": "6686ada5-43a8-40b6-9a05-6894503606db",
+      "dataset_id": "a9bedd04-51cb-42ad-83fe-cd749de71f1b",
+      "dataset_version_id": "fed15dc1-33a7-447b-a841-d0ede4cba838",
+      "doi": "10.1126/sciadv.adm7506",
+      "pmid": "38578993",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-8f3e7fcf-0b16-4a29-a5f1-a7a8b267d689",
+      "collection_id": "ab6823e0-506e-461b-b1f9-d30e69a01687",
+      "dataset_id": "8f3e7fcf-0b16-4a29-a5f1-a7a8b267d689",
+      "dataset_version_id": "e02e5990-fede-40c2-be39-5505e8ef4992",
+      "doi": "10.1073/pnas.2404775121",
+      "pmid": "39471215",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-0ba636a1-4754-4786-a8be-7ab3cf760fd6",
+      "collection_id": "48259aa8-f168-4bf5-b797-af8e88da6637",
+      "dataset_id": "0ba636a1-4754-4786-a8be-7ab3cf760fd6",
+      "dataset_version_id": "ed8cdda6-9985-4a62-933a-eee60b11cb18",
+      "doi": "10.1038/s41588-024-01688-9",
+      "pmid": "38548988",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-b3c9904b-2ffd-4038-8620-ee1c5b072e9c",
+      "collection_id": "2d40e6a7-f2fd-49ba-9db9-6b97e4c6dad5",
+      "dataset_id": "b3c9904b-2ffd-4038-8620-ee1c5b072e9c",
+      "dataset_version_id": "5fd93c55-8047-48fb-905c-6ef2f7767483",
+      "doi": "10.1038/s43587-024-00613-3",
+      "pmid": "38622407",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-51d9716c-50bb-4fd8-8d1e-7d9329969cb7",
+      "collection_id": "f30e0bf7-7b03-44b0-b312-cda799ef0240",
+      "dataset_id": "51d9716c-50bb-4fd8-8d1e-7d9329969cb7",
+      "dataset_version_id": "c4bfcccf-6009-4590-a06d-c1443372c6c7",
+      "doi": "10.1016/j.celrep.2024.114247",
+      "pmid": "38907996",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-429d21fd-bb9a-4abf-922b-c15138524bdd",
+      "collection_id": "9f29fcd0-7075-4420-bd61-e2ec1aebad89",
+      "dataset_id": "429d21fd-bb9a-4abf-922b-c15138524bdd",
+      "dataset_version_id": "5734e8c9-de71-45c3-b88e-5b45e6232652",
+      "doi": "10.1016/j.ajt.2024.08.019",
+      "pmid": "39197591",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ecce9688-66ea-4600-98f7-84aed7421c01",
+      "collection_id": "cae8bad0-39e9-4771-85a7-822b0e06de9f",
+      "dataset_id": "ecce9688-66ea-4600-98f7-84aed7421c01",
+      "dataset_version_id": "690cd774-112b-489d-af6c-8fd8aa2de80b",
+      "doi": "10.1038/s41586-023-06981-x",
+      "pmid": "38122823",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-06ef6b36-6c9b-4e10-8a94-d0baf274276e",
+      "collection_id": "d2684035-a36e-458e-96af-8e37930bfdf6",
+      "dataset_id": "06ef6b36-6c9b-4e10-8a94-d0baf274276e",
+      "dataset_version_id": "9fbe9e66-2649-4bc7-b729-f89e37423552",
+      "doi": "10.1096/fj.202300601rrr",
+      "pmid": "38742770",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-093d3bfe-6f0f-4ac0-a7a1-829f94d0a49f",
+      "collection_id": "c1241244-b22d-483d-875b-75699efb9f3c",
+      "dataset_id": "093d3bfe-6f0f-4ac0-a7a1-829f94d0a49f",
+      "dataset_version_id": "dea9f35e-1be6-4240-919d-7eb2f471cbe9",
+      "doi": "10.1038/s41588-022-01243-4",
+      "pmid": "36543915",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-842c6f5d-4a94-4eef-8510-8c792d1124bc",
+      "collection_id": "4195ab4c-20bd-4cd3-8b3d-65601277e731",
+      "dataset_id": "842c6f5d-4a94-4eef-8510-8c792d1124bc",
+      "dataset_version_id": "296226b4-4916-44a3-97cc-60bdfb95f2e1",
+      "doi": "10.1038/s41586-023-06252-9",
+      "pmid": "37380767",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-c05e6940-729c-47bd-a2a6-6ce3730c4919",
+      "collection_id": "9d63fcf1-5ca0-4006-8d8f-872f3327dbe9",
+      "dataset_id": "c05e6940-729c-47bd-a2a6-6ce3730c4919",
+      "dataset_version_id": "a08ce2b5-813f-4596-832b-088f02efb55d",
+      "doi": "10.1186/s40478-023-01568-z",
+      "pmid": "37217978",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-13149914-ea03-4f01-8bf6-b793b667127b",
+      "collection_id": "4d8fed08-2d6d-4692-b5ea-464f1d072077",
+      "dataset_id": "13149914-ea03-4f01-8bf6-b793b667127b",
+      "dataset_version_id": "52ff91e6-8c26-45ae-9003-542dada98506",
+      "doi": "10.1126/science.adf1226",
+      "pmid": "37824650",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-4a90bbba-df97-4a28-83ae-7386fe7d9167",
+      "collection_id": "964581c3-b5ac-494d-9bd4-0dcb6fb058da",
+      "dataset_id": "4a90bbba-df97-4a28-83ae-7386fe7d9167",
+      "dataset_version_id": "81c46dbb-8d83-4e5f-b61b-d9a0338490e2",
+      "doi": "10.1177/00220345221147908",
+      "pmid": "36726292",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb",
+      "collection_id": "283d65eb-dd53-496d-adb7-7570c7caa443",
+      "dataset_id": "f32c2c13-bb1a-4ffd-a457-60b64ecfa4cb",
+      "dataset_version_id": "87e73a20-47e3-476c-8955-13eced77d320",
+      "doi": "10.1126/science.add7046",
+      "pmid": "37824663",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-1fc48734-35ee-4372-885c-95fd2674c75a",
+      "collection_id": "35928d1c-36fc-4f93-9a8d-0b921ab41745",
+      "dataset_id": "1fc48734-35ee-4372-885c-95fd2674c75a",
+      "dataset_version_id": "57f3c92b-a07a-41da-b660-88eb9f93c4c9",
+      "doi": "10.1126/science.adf2359",
+      "pmid": "37824649",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-96d4a4cd-db8e-4320-af10-a7d9418bc647",
+      "collection_id": "b1912131-de29-4f13-b528-164b45d69cfd",
+      "dataset_id": "96d4a4cd-db8e-4320-af10-a7d9418bc647",
+      "dataset_version_id": "4a0a5782-f2d7-4904-b618-3d7a9106502e",
+      "doi": "10.1016/j.molmet.2023.101746",
+      "pmid": "37286033",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-5b9b89d2-2e3e-4ad1-8965-666f64540fea",
+      "collection_id": "d9a9760c-e43d-404d-86aa-447c9a1e9120",
+      "dataset_id": "5b9b89d2-2e3e-4ad1-8965-666f64540fea",
+      "dataset_version_id": "d4ef92c4-19e6-468e-925f-52943000e482",
+      "doi": "10.1016/j.ccell.2023.08.015",
+      "pmid": "37738975",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-2e9d2f32-4cfb-49b5-b990-cbf4c241214e",
+      "collection_id": "20eea6c8-9d64-42c9-9b6f-c11b5249e0e9",
+      "dataset_id": "2e9d2f32-4cfb-49b5-b990-cbf4c241214e",
+      "dataset_version_id": "f35a8c3f-b3a0-4373-a4cd-c937db7f7ec2",
+      "doi": "10.1038/s41467-023-40505-5",
+      "pmid": "37591828",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-0129dbd9-a7d3-4f6b-96b9-1da155a93748",
+      "collection_id": "af893e86-8e9f-41f1-a474-ef05359b1fb7",
+      "dataset_id": "0129dbd9-a7d3-4f6b-96b9-1da155a93748",
+      "dataset_version_id": "7f2413c4-38c2-4559-a959-e649e2118586",
+      "doi": "10.1016/j.xgen.2023.100298",
+      "pmid": "37388908",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-9f1a899f-05a0-44c5-8aa9-39df61ae4324",
+      "collection_id": "7855daa4-3f34-4aae-b65a-87720c02e7cd",
+      "dataset_id": "9f1a899f-05a0-44c5-8aa9-39df61ae4324",
+      "dataset_version_id": "bcd39ae8-da6a-4c50-8764-057d54b3bc9c",
+      "doi": "10.1073/pnas.2306153120",
+      "pmid": "37566633",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-8d1dd010-5cbc-43fb-83f8-e0de8e8517da",
+      "collection_id": "d17249d2-0e6e-4500-abb8-e6c93fa1ac6f",
+      "dataset_id": "8d1dd010-5cbc-43fb-83f8-e0de8e8517da",
+      "dataset_version_id": "d7e40fdb-e3dd-45be-837f-0634afa7a7d6",
+      "doi": "10.1126/science.adf6812",
+      "pmid": "37824655",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-90d4a63b-5c02-43eb-acde-c49345681601",
+      "collection_id": "d36ca85c-3e8b-444c-ba3e-a645040c6185",
+      "dataset_id": "90d4a63b-5c02-43eb-acde-c49345681601",
+      "dataset_version_id": "823e1905-e689-402e-a6d3-b6a0a26b5063",
+      "doi": "10.1016/j.celrep.2022.111838",
+      "pmid": "36543131",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-019c7af2-c827-4454-9970-44d5e39ce068",
+      "collection_id": "64b24fda-6591-4ce1-89e7-33eb6c43ad7b",
+      "dataset_id": "019c7af2-c827-4454-9970-44d5e39ce068",
+      "dataset_version_id": "06a6bde8-f541-4c04-9302-fd26fb995675",
+      "doi": "10.1016/j.jcmgh.2022.02.007",
+      "pmid": "35176508",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-3294d050-6eeb-4a00-b24c-71aacc9b777f",
+      "collection_id": "0a77d4c0-d5d0-40f0-aa1a-5e1429bcbd7e",
+      "dataset_id": "3294d050-6eeb-4a00-b24c-71aacc9b777f",
+      "dataset_version_id": "d9a1c2e4-5dd2-4afa-96b1-98876ff00f51",
+      "doi": "10.1016/j.molmet.2022.101595",
+      "pmid": "36113773",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-9a281de7-cee5-4e80-8584-1929f46f152f",
+      "collection_id": "63d03351-06be-478e-a0db-f7a653b6b19b",
+      "dataset_id": "9a281de7-cee5-4e80-8584-1929f46f152f",
+      "dataset_version_id": "172f5704-8ec1-4f79-bf2c-88fdd19338eb",
+      "doi": "10.1073/pnas.2200914119",
+      "pmid": "35858321",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-0bae7ebf-eb54-46a6-be9a-3461cecefa4c",
+      "collection_id": "dc3a5256-5c39-4a21-ac0c-4ede3e7b2323",
+      "dataset_id": "0bae7ebf-eb54-46a6-be9a-3461cecefa4c",
+      "dataset_version_id": "a305d1c6-2e04-42af-8643-ff300cfafacf",
+      "doi": "10.1038/s41467-022-35297-z",
+      "pmid": "36496458",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-8d73847b-33e7-48f0-837f-e3e6579bf12d",
+      "collection_id": "b1a879f6-5638-48d3-8f64-f6592c1b1561",
+      "dataset_id": "8d73847b-33e7-48f0-837f-e3e6579bf12d",
+      "dataset_version_id": "db8066ce-93eb-41f3-880e-14137bc2483e",
+      "doi": "10.1126/science.abo0510",
+      "pmid": "35549310",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-3c361813-5d5e-4868-bfe5-e7591e7b5381",
+      "collection_id": "e1fa9900-3fc9-4b57-9dce-c95724c88716",
+      "dataset_id": "3c361813-5d5e-4868-bfe5-e7591e7b5381",
+      "dataset_version_id": "992791d9-4ba2-4ca6-94ef-1013f73e4696",
+      "doi": "10.1126/science.abo7257",
+      "pmid": "36007006",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-3e524d45-2265-4440-b903-3c30d51a0b17",
+      "collection_id": "af286675-7167-4816-a907-c72d41b73d37",
+      "dataset_id": "3e524d45-2265-4440-b903-3c30d51a0b17",
+      "dataset_version_id": "54132d65-74d1-489a-bc1d-9c1039e3b96c",
+      "doi": "10.1016/j.devcel.2022.07.004",
+      "pmid": "35914526",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-3faad104-2ab8-4434-816d-474d8d2641db",
+      "collection_id": "dde06e0f-ab3b-46be-96a2-a8082383c4a1",
+      "dataset_id": "3faad104-2ab8-4434-816d-474d8d2641db",
+      "dataset_version_id": "1e44db10-b572-46cc-adae-dcc7acd44ca6",
+      "doi": "10.1126/science.abf3041",
+      "pmid": "35389779",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-dea1aa78-c0a2-413f-b375-f91cce49e4d0",
+      "collection_id": "b0f0b447-ac37-45b0-b1bf-5c0b7d871120",
+      "dataset_id": "dea1aa78-c0a2-413f-b375-f91cce49e4d0",
+      "dataset_version_id": "d9757575-4abe-4268-971d-b83593a6351e",
+      "doi": "10.1038/s41593-022-01061-1",
+      "pmid": "35513515",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ddb22b3d-a75c-4dd1-9730-dff7fc8ca530",
+      "collection_id": "44531dd9-1388-4416-a117-af0a99de2294",
+      "dataset_id": "ddb22b3d-a75c-4dd1-9730-dff7fc8ca530",
+      "dataset_version_id": "135bdd30-d055-48fc-9578-6fe3a6df3c18",
+      "doi": "10.1002/hep4.1854",
+      "pmid": "34792289",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-4ed927e9-c099-49af-b8ce-a2652d069333",
+      "collection_id": "a3ffde6c-7ad2-498a-903c-d58e732f7470",
+      "dataset_id": "4ed927e9-c099-49af-b8ce-a2652d069333",
+      "dataset_version_id": "9130af6d-b035-4c2c-868a-ef9a572270be",
+      "doi": "10.1126/science.abl4290",
+      "pmid": "35549429",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-e84f2780-51e8-4cfa-8aa0-13bbfef677c7",
+      "collection_id": "74e10dc4-cbb2-4605-a189-8a1cd8e44d8c",
+      "dataset_id": "e84f2780-51e8-4cfa-8aa0-13bbfef677c7",
+      "dataset_version_id": "a2ebec68-7e59-4c44-a88f-c9ef87139d2e",
+      "doi": "10.1016/j.cell.2021.12.018",
+      "pmid": "35021063",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-53d208b0-2cfd-4366-9866-c3c6114081bc",
+      "collection_id": "e5f58829-1a66-40b5-a624-9046778e74f5",
+      "dataset_id": "53d208b0-2cfd-4366-9866-c3c6114081bc",
+      "dataset_version_id": "1c88f927-bcbb-4bb1-9881-281842945a2d",
+      "doi": "10.1126/science.abl4896",
+      "pmid": "35549404",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-de985818-285f-4f59-9dbd-d74968fddba3",
+      "collection_id": "c9706a92-0e5f-46c1-96d8-20e42467f287",
+      "dataset_id": "de985818-285f-4f59-9dbd-d74968fddba3",
+      "dataset_version_id": "8bd3e220-f9dd-4088-ba39-0c72767b5ed9",
+      "doi": "10.1016/j.xcrm.2021.100219",
+      "pmid": "33763657",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ae4f8ddd-cac9-4172-9681-2175da462f2e",
+      "collection_id": "c8565c6a-01a1-435b-a549-f11b452a83a8",
+      "dataset_id": "ae4f8ddd-cac9-4172-9681-2175da462f2e",
+      "dataset_version_id": "78cf8dfa-3bca-44bd-8207-997118dfd15d",
+      "doi": "10.1038/s41586-021-03910-8",
+      "pmid": "34616070",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-ed5d841d-6346-47d4-ab2f-7119ad7e3a35",
+      "collection_id": "b0cf0afa-ec40-4d65-b570-ed4ceacc6813",
+      "dataset_id": "ed5d841d-6346-47d4-ab2f-7119ad7e3a35",
+      "dataset_version_id": "4078abd1-063d-4b35-aa04-324dddf8244e",
+      "doi": "10.1016/j.cell.2021.04.048",
+      "pmid": "34062119",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    },
+    {
+      "id": "d-cxg-76150f40-1989-4977-9e23-696e72d59d9e",
+      "collection_id": "32f2fd23-ec74-486f-9544-e5b2f41725f5",
+      "dataset_id": "76150f40-1989-4977-9e23-696e72d59d9e",
+      "dataset_version_id": "006980b4-1d18-4a37-a268-8ed2845cb4d2",
+      "doi": "10.1038/s41588-021-00972-2",
+      "pmid": "34857954",
+      "checks": [
+        "repository primary-data designation checked",
+        "public dataset version checked",
+        "unique publication DOI"
+      ]
+    }
+  ],
+  "source_snapshot_sha256": {
+    "tools.tsv": "d2860435cae99621b9debd4a2099818885f2889d19402140e8f28efb2647e7d0",
+    "categories-idx.tsv": "c62f9a4f4cf35cb3e2204cc1f773fc40035560fc97e692683b236dd2a4f95d5d",
+    "doi-idx.tsv": "875a50d4b6f6653769d245c7826d22e3ebcd892b654ef33b2991d8dcc74475c3",
+    "references.tsv": "49cf133e698d162cbfad401857604672a68d08863ee8b345eecb681be3c8750e",
+    "cellxgene-collections.json": "018b58a5c2852b8a949a0021b4103225a0a6985d6e1b8d23f6536835c630f7d0",
+    "cellxgene-datasets.json": "236b4b531e3860bac9acc36b068954ab051ced359d9b0b93c9827d0cdf294227"
+  }
+}

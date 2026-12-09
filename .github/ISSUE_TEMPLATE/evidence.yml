@@ -1,0 +1,22 @@
+name: Evidence correction or contribution
+description: Propose a source-backed addition or correction
+title: '[Evidence] '
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Existing record ID or proposed entity
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: DOI or source URL
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: Claim, source locator, experimental scope, limitation and proposed change
+    validations:
+      required: true

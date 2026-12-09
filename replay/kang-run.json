@@ -1,0 +1,854 @@
+{
+  "kind": "atlas_original",
+  "run_id": "atlas-kang-lodo-v2",
+  "evaluation_id": "x-atlas-kang-lodo",
+  "source": {
+    "publication": "https://doi.org/10.1038/nbt.4042",
+    "accession": "GSE96583",
+    "samples": [
+      "GSM2560248",
+      "GSM2560249"
+    ],
+    "sha256": "e5d41a3248a813f99d68fd5c9eb9773de7f46a83680a67f4a02d683b8955fe80",
+    "inputs": [
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_RAW.tar",
+        "filename": "GSE96583_RAW.tar",
+        "sha256": "e5d41a3248a813f99d68fd5c9eb9773de7f46a83680a67f4a02d683b8955fe80"
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.genes.tsv.gz",
+        "filename": "GSE96583_batch2.genes.tsv.gz",
+        "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca"
+      },
+      {
+        "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.total.tsne.df.tsv.gz",
+        "filename": "GSE96583_batch2.total.tsne.df.tsv.gz",
+        "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09"
+      }
+    ]
+  },
+  "manifest": "kang-donor-split.json",
+  "split_sha256": "f97f6d4ab7c0dfb0d23f7babbc29a162fbc5c136936a8f9f005fbaeca2a4fc60",
+  "implementation_sha256": "6e9949c5ebbbbe95c73791d095a764aa4c02ad1e7105cc5bbb4a3a9c7ff6db31",
+  "models": {
+    "observed_control": "1.0.0",
+    "pooled_delta": "1.0.0",
+    "cell_type_delta": "1.0.0"
+  },
+  "pretrained_weights": false,
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows",
+    "machine": "AMD64",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1"
+  },
+  "seed": 20261209,
+  "seed_use": "Donor resampling after deterministic leave-one-donor-out scoring.",
+  "bootstrap_draws": 10000,
+  "preprocessing": "GEO count matrices keyed to source metadata within each arm; annotated singlets with positive libraries; log1p of counts per 10,000.",
+  "readout_selection": "2,000 highest mean control expressions across training donor by type groups, per fold.",
+  "estimand": "Mean treated gene expression per donor and cell type, evaluated as squared error of response delta.",
+  "coverage_rules": {
+    "training_cells_per_arm": 20,
+    "prediction_control_cells": 20,
+    "scoring_treated_cells": 20
+  },
+  "minimum_training_donors_for_type": 2,
+  "aggregation": "Mean over genes, then eligible cell types within donor, then an equal-weight mean across donors.",
+  "nonempty_annotated_singlets": 24673,
+  "raw_features": 35635,
+  "aligned_cells": 29065,
+  "mean_mse": {
+    "observed_control": 0.10713461514287496,
+    "pooled_delta": 0.036959592535605594,
+    "cell_type_delta": 0.01989579085586091
+  },
+  "paired_mse_differences": [
+    {
+      "method": "pooled_delta",
+      "comparator": "observed_control",
+      "mean_mse_difference": -0.07017502260726936,
+      "by_donor": [
+        -0.07321012670087378,
+        -0.06960524559941875,
+        -0.05221893088328887,
+        -0.0662332450562802,
+        -0.0802191064772709,
+        -0.07910939716532175,
+        -0.06383768290809101,
+        -0.07696644606760966
+      ],
+      "donor_resampling_percentiles": [
+        -0.07586157014355603,
+        -0.06386234978898393
+      ]
+    },
+    {
+      "method": "cell_type_delta",
+      "comparator": "observed_control",
+      "mean_mse_difference": -0.08723882428701404,
+      "by_donor": [
+        -0.09186420993283674,
+        -0.08556073052533628,
+        -0.06435448579111475,
+        -0.08181214295326994,
+        -0.10249214473242081,
+        -0.09970107422051838,
+        -0.07734319080386551,
+        -0.09478261533675
+      ],
+      "donor_resampling_percentiles": [
+        -0.09508387052636288,
+        -0.07882544527560663
+      ]
+    },
+    {
+      "method": "cell_type_delta",
+      "comparator": "pooled_delta",
+      "mean_mse_difference": -0.017063801679744688,
+      "by_donor": [
+        -0.01865408323196296,
+        -0.015955484925917536,
+        -0.012135554907825887,
+        -0.01557889789698974,
+        -0.022273038255149907,
+        -0.020591677055196624,
+        -0.0135055078957745,
+        -0.01781616926914033
+      ],
+      "donor_resampling_percentiles": [
+        -0.019330888072630545,
+        -0.014890062212651467
+      ]
+    }
+  ],
+  "folds": [
+    {
+      "fold": "donor-101",
+      "held_out_donor": "101",
+      "readout_genes_sha256": "d2f9ee487bdff4fa218ab41d190bc3e1e531c8f5210bc1534aaa46b52a4c7814",
+      "predictions_sha256": "f2d9717178ee27775e31245bb7d4b28d6a22c5d43819fc23952db162d47b7927",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 107,
+          "treated_cells": 135,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.08644032458515889,
+            "pooled_delta": 0.02561239086763589,
+            "cell_type_delta": 0.01404566449482535
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 202,
+          "treated_cells": 253,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.20379364479863318,
+            "pooled_delta": 0.06009593455143142,
+            "cell_type_delta": 0.010879681333899001
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 293,
+          "treated_cells": 382,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.04703130391748793,
+            "pooled_delta": 0.017942110013715762,
+            "cell_type_delta": 0.005381740624260572
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 74,
+          "treated_cells": 105,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.054868392910417445,
+            "pooled_delta": 0.0344592393725381,
+            "cell_type_delta": 0.020962280662165704
+          }
+        },
+        {
+          "cell_type": "Dendritic cells",
+          "control_cells": 21,
+          "treated_cells": 34,
+          "training_donors_for_type": 4,
+          "losses": {
+            "observed_control": 0.16705233099295103,
+            "pooled_delta": 0.06559214270718855,
+            "cell_type_delta": 0.05047933010371864
+          }
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 80,
+          "treated_cells": 144,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.14833226288028983,
+            "pooled_delta": 0.03534666146277692,
+            "cell_type_delta": 0.016061864483270565
+          }
+        },
+        {
+          "cell_type": "NK cells",
+          "control_cells": 70,
+          "treated_cells": 104,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.07427479344176796,
+            "pooled_delta": 0.030273687645303277,
+            "cell_type_delta": 0.020933022294709377
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.11168472193238663,
+        "pooled_delta": 0.03847459523151285,
+        "cell_type_delta": 0.01982051199954989
+      }
+    },
+    {
+      "fold": "donor-1015",
+      "held_out_donor": "1015",
+      "readout_genes_sha256": "cfe7bea570ace5bed0c59a2d65cc58d7ce7f56b400feb8f75c12f0dce99c801b",
+      "predictions_sha256": "a6418df08d196add6a4ed2426618849edaec8967c9f2a31d6ea948002f367b61",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 453,
+          "treated_cells": 341,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.0701724603019203,
+            "pooled_delta": 0.01580636054501775,
+            "cell_type_delta": 0.0070705425657277814
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 779,
+          "treated_cells": 671,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.18090500736269918,
+            "pooled_delta": 0.05052979184931914,
+            "cell_type_delta": 0.00641691815112989
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 848,
+          "treated_cells": 734,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.041752018418941446,
+            "pooled_delta": 0.014380051309665758,
+            "cell_type_delta": 0.003096468098733544
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 179,
+          "treated_cells": 133,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.05092155915267909,
+            "pooled_delta": 0.025981085953462407,
+            "cell_type_delta": 0.014082786220827759
+          }
+        },
+        {
+          "cell_type": "Dendritic cells",
+          "control_cells": 30,
+          "treated_cells": 30,
+          "training_donors_for_type": 4,
+          "losses": {
+            "observed_control": 0.15806336310184696,
+            "pooled_delta": 0.05722821884976441,
+            "cell_type_delta": 0.04556379992829625
+          }
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 252,
+          "treated_cells": 228,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.1359155436208117,
+            "pooled_delta": 0.03051256257819373,
+            "cell_type_delta": 0.013819734455408045
+          }
+        },
+        {
+          "cell_type": "NK cells",
+          "control_cells": 177,
+          "treated_cells": 195,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.06616019114951173,
+            "pooled_delta": 0.022215352827056077,
+            "cell_type_delta": 0.01491478001093327
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.10055573472977293,
+        "pooled_delta": 0.030950489130354187,
+        "cell_type_delta": 0.01499500420443665
+      }
+    },
+    {
+      "fold": "donor-1016",
+      "held_out_donor": "1016",
+      "readout_genes_sha256": "497c6d7e7137a1f70c0dc520b06af6d72e2215abc4046e4bbd855958d2b49536",
+      "predictions_sha256": "133835dd8618fae746b680274316e54d60d2b981b5125dd4dc02d9d28cd4d894",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 126,
+          "treated_cells": 116,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.07647934503496337,
+            "pooled_delta": 0.024127904358142358,
+            "cell_type_delta": 0.013607253863912426
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 369,
+          "treated_cells": 329,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.14398105685904478,
+            "pooled_delta": 0.033522212257176304,
+            "cell_type_delta": 0.012737044187780785
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 422,
+          "treated_cells": 353,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.0361690712366915,
+            "pooled_delta": 0.021016991471261483,
+            "cell_type_delta": 0.004947065158043904
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 536,
+          "treated_cells": 489,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.04429867548242637,
+            "pooled_delta": 0.019063672211471313,
+            "cell_type_delta": 0.008518116340561065
+          }
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 115,
+          "treated_cells": 128,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.09873482069149901,
+            "pooled_delta": 0.02213980152657708,
+            "cell_type_delta": 0.01808509685406756
+          }
+        },
+        {
+          "cell_type": "NK cells",
+          "control_cells": 128,
+          "treated_cells": 195,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.058577040931649824,
+            "pooled_delta": 0.025055843111913112,
+            "cell_type_delta": 0.014218519085220585
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.07637333503937914,
+        "pooled_delta": 0.024154404156090273,
+        "cell_type_delta": 0.012018849248264386
+      }
+    },
+    {
+      "fold": "donor-1039",
+      "held_out_donor": "1039",
+      "readout_genes_sha256": "f87876c0903a84363489a2bff29e5808b45c6011483b47d1f7e87c4760b9f7d5",
+      "predictions_sha256": "cb5d0a5106433cc473f43c83f5e416fcd8c513ae070f1d5db53f41820eadcc51",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 27,
+          "treated_cells": 40,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.10642021724862061,
+            "pooled_delta": 0.05178648044946576,
+            "cell_type_delta": 0.040230060602246154
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 126,
+          "treated_cells": 165,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.16082467680157214,
+            "pooled_delta": 0.04349407034250709,
+            "cell_type_delta": 0.012647412346953523
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 189,
+          "treated_cells": 281,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.050168589222622885,
+            "pooled_delta": 0.02073631221645237,
+            "cell_type_delta": 0.008043012082050051
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 26,
+          "treated_cells": 31,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.09637146633596358,
+            "pooled_delta": 0.0678406637092653,
+            "cell_type_delta": 0.05655609351512124
+          }
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 34,
+          "treated_cells": 47,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.1436304820912892,
+            "pooled_delta": 0.04239167970097682,
+            "cell_type_delta": 0.030878138387347664
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.11148308634001367,
+        "pooled_delta": 0.045249841283733466,
+        "cell_type_delta": 0.029670943386743726
+      }
+    },
+    {
+      "fold": "donor-107",
+      "held_out_donor": "107",
+      "readout_genes_sha256": "813bd77dc961f75e231a5cd85b334c89b8b8cddb3df3d422776cd473a6dcba7a",
+      "predictions_sha256": "8b4ac60efc8f2c22d94d47e72429d450174377192ff22bfa0faefae96bfbcd91",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 44,
+          "treated_cells": 54,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.09999806988899954,
+            "pooled_delta": 0.04511410539826462,
+            "cell_type_delta": 0.030996148115459594
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 209,
+          "treated_cells": 169,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.21813040056322336,
+            "pooled_delta": 0.06811248390299439,
+            "cell_type_delta": 0.010566257276211428
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 158,
+          "treated_cells": 186,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.049666517975423714,
+            "pooled_delta": 0.02081664834426068,
+            "cell_type_delta": 0.008325953049186796
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 20,
+          "treated_cells": 15,
+          "training_donors_for_type": 7,
+          "losses": null
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 32,
+          "treated_cells": 37,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.16307443953706444,
+            "pooled_delta": 0.05048612310838918,
+            "cell_type_delta": 0.03377505752594903
+          }
+        },
+        {
+          "cell_type": "NK cells",
+          "control_cells": 40,
+          "treated_cells": 46,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.104534711945585,
+            "pooled_delta": 0.04977924677003271,
+            "cell_type_delta": 0.03928000028138518
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.12708082798205922,
+        "pooled_delta": 0.04686172150478831,
+        "cell_type_delta": 0.024588683249638404
+      }
+    },
+    {
+      "fold": "donor-1244",
+      "held_out_donor": "1244",
+      "readout_genes_sha256": "64e164480f2a7f7f9f0224cfbfc06f49e8670db5fd66a4dbd4dfb78d24e660df",
+      "predictions_sha256": "32def45c8ff0aa11550ed99c7d55716d5dccf8ed1300acf065dba835e543186b",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 116,
+          "treated_cells": 93,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.07687388451974886,
+            "pooled_delta": 0.024423508982091485,
+            "cell_type_delta": 0.01678370423200577
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 415,
+          "treated_cells": 290,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.229784825050694,
+            "pooled_delta": 0.07542306924892417,
+            "cell_type_delta": 0.011489130037266483
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 1068,
+          "treated_cells": 854,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.046188403636810045,
+            "pooled_delta": 0.01895720718802692,
+            "cell_type_delta": 0.004300150611311046
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 58,
+          "treated_cells": 32,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.07070184315342294,
+            "pooled_delta": 0.04721187720973835,
+            "cell_type_delta": 0.036780414014007536
+          }
+        },
+        {
+          "cell_type": "Dendritic cells",
+          "control_cells": 47,
+          "treated_cells": 33,
+          "training_donors_for_type": 4,
+          "losses": {
+            "observed_control": 0.18798960775894893,
+            "pooled_delta": 0.06874609602906627,
+            "cell_type_delta": 0.05176735259282376
+          }
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 56,
+          "treated_cells": 35,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.17930946403884343,
+            "pooled_delta": 0.056078679048903096,
+            "cell_type_delta": 0.03514191636568487
+          }
+        },
+        {
+          "cell_type": "NK cells",
+          "control_cells": 105,
+          "treated_cells": 114,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.08062424552367563,
+            "pooled_delta": 0.02686605581814117,
+            "cell_type_delta": 0.01730208628541559
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.12449603909744911,
+        "pooled_delta": 0.045386641932127346,
+        "cell_type_delta": 0.02479496487693072
+      }
+    },
+    {
+      "fold": "donor-1256",
+      "held_out_donor": "1256",
+      "readout_genes_sha256": "bd286c43706987042fe4af16ea888cf83c805ad0023315fb3f1c9edc5458c80d",
+      "predictions_sha256": "43c073b567ef7d1416231b5c40583f855c528faad0f1fa25e42d4787186ccc31",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 216,
+          "treated_cells": 208,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.06569428104534543,
+            "pooled_delta": 0.01708214709823176,
+            "cell_type_delta": 0.008863879688681575
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 390,
+          "treated_cells": 375,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.17442473761763883,
+            "pooled_delta": 0.04650281938519535,
+            "cell_type_delta": 0.008245149443997707
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 1001,
+          "treated_cells": 954,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.04059720290999171,
+            "pooled_delta": 0.01656591938424718,
+            "cell_type_delta": 0.003785203283543191
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 131,
+          "treated_cells": 112,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.054902427896984476,
+            "pooled_delta": 0.024348671537872478,
+            "cell_type_delta": 0.016339874191103162
+          }
+        },
+        {
+          "cell_type": "Dendritic cells",
+          "control_cells": 26,
+          "treated_cells": 32,
+          "training_donors_for_type": 4,
+          "losses": {
+            "observed_control": 0.1381300075401758,
+            "pooled_delta": 0.062290766190546576,
+            "cell_type_delta": 0.05813043787153958
+          }
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 69,
+          "treated_cells": 97,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.12918664429718382,
+            "pooled_delta": 0.03172174152365067,
+            "cell_type_delta": 0.018045733372264863
+          }
+        },
+        {
+          "cell_type": "NK cells",
+          "control_cells": 261,
+          "treated_cells": 231,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.061759130905343046,
+            "pooled_delta": 0.01931858673628189,
+            "cell_type_delta": 0.00988181873447434
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.09495634745895186,
+        "pooled_delta": 0.031118664550860847,
+        "cell_type_delta": 0.017613156655086348
+      }
+    },
+    {
+      "fold": "donor-1488",
+      "held_out_donor": "1488",
+      "readout_genes_sha256": "0bc10fc5742b4a9edbdca3f242db3a764cee68ee032bc693bd2d0e16726b38b5",
+      "predictions_sha256": "9e957655c99fc794ed17c71bee61029ab80deadbeb0e95b17cf6439b30c51178",
+      "groups": [
+        {
+          "cell_type": "B cells",
+          "control_cells": 218,
+          "treated_cells": 279,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.08015953930316333,
+            "pooled_delta": 0.020294803932323614,
+            "cell_type_delta": 0.008095831329053024
+          }
+        },
+        {
+          "cell_type": "CD14+ Monocytes",
+          "control_cells": 295,
+          "treated_cells": 348,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.1963412307130509,
+            "pooled_delta": 0.056416902982415695,
+            "cell_type_delta": 0.008951794960071377
+          }
+        },
+        {
+          "cell_type": "CD4 T cells",
+          "control_cells": 1182,
+          "treated_cells": 1484,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.04382762225611286,
+            "pooled_delta": 0.01702981004095965,
+            "cell_type_delta": 0.0021621202727666374
+          }
+        },
+        {
+          "cell_type": "CD8 T cells",
+          "control_cells": 58,
+          "treated_cells": 43,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.07843636895933215,
+            "pooled_delta": 0.037430774577028446,
+            "cell_type_delta": 0.03204182515423031
+          }
+        },
+        {
+          "cell_type": "Dendritic cells",
+          "control_cells": 43,
+          "treated_cells": 54,
+          "training_donors_for_type": 4,
+          "losses": {
+            "observed_control": 0.1531672871610882,
+            "pooled_delta": 0.04672306498727186,
+            "cell_type_delta": 0.02938267102407362
+          }
+        },
+        {
+          "cell_type": "FCGR3A+ Monocytes",
+          "control_cells": 101,
+          "treated_cells": 144,
+          "training_donors_for_type": 7,
+          "losses": {
+            "observed_control": 0.14051745649612554,
+            "pooled_delta": 0.031177047044188045,
+            "cell_type_delta": 0.014270436142302861
+          }
+        },
+        {
+          "cell_type": "NK cells",
+          "control_cells": 116,
+          "treated_cells": 168,
+          "training_donors_for_type": 6,
+          "losses": {
+            "observed_control": 0.080678295052037,
+            "pooled_delta": 0.02529027390345507,
+            "cell_type_delta": 0.014744813701162242
+          }
+        }
+      ],
+      "losses": {
+        "observed_control": 0.11044682856298715,
+        "pooled_delta": 0.033480382495377485,
+        "cell_type_delta": 0.015664213226237154
+      }
+    }
+  ],
+  "held_out_treatment_audit": {
+    "operation": "Shift held-out treated means by 17, then withhold them entirely.",
+    "checks": [
+      {
+        "fold": "donor-101",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      },
+      {
+        "fold": "donor-1015",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      },
+      {
+        "fold": "donor-1016",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      },
+      {
+        "fold": "donor-1039",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      },
+      {
+        "fold": "donor-107",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      },
+      {
+        "fold": "donor-1244",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      },
+      {
+        "fold": "donor-1256",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      },
+      {
+        "fold": "donor-1488",
+        "readout_and_predictions_unchanged": true,
+        "all_errors_changed": true,
+        "predictions_unchanged_without_test_treatment": true
+      }
+    ]
+  }
+}

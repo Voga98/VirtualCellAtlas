@@ -1,0 +1,142 @@
+[
+  {
+    "evaluation_id": "x-biolord-adamson",
+    "study_id": "b-biolord",
+    "dataset_id": "d-adamson",
+    "unit": "Single-target identity",
+    "train": "Target excluded from supervised training",
+    "test": "Unseen single target",
+    "pretraining": "External feature coverage not specified here",
+    "resource": "https://github.com/nitzanlab/biolord"
+  },
+  {
+    "evaluation_id": "x-biolord-norman-0",
+    "study_id": "b-biolord",
+    "dataset_id": "d-norman",
+    "unit": "Pair identity",
+    "train": "Neither constituent is seen",
+    "test": "Pair with zero seen components",
+    "pretraining": "External feature coverage not specified here",
+    "resource": "https://github.com/nitzanlab/biolord"
+  },
+  {
+    "evaluation_id": "x-biolord-norman-1",
+    "study_id": "b-biolord",
+    "dataset_id": "d-norman",
+    "unit": "Pair identity",
+    "train": "One constituent is seen",
+    "test": "Pair with one seen component",
+    "pretraining": "External feature coverage not specified here",
+    "resource": "https://github.com/nitzanlab/biolord"
+  },
+  {
+    "evaluation_id": "x-biolord-norman-2",
+    "study_id": "b-biolord",
+    "dataset_id": "d-norman",
+    "unit": "Pair identity",
+    "train": "Both constituents are seen",
+    "test": "Pair with two seen components",
+    "pretraining": "External feature coverage not specified here",
+    "resource": "https://github.com/nitzanlab/biolord"
+  },
+  {
+    "evaluation_id": "x-linear-norman",
+    "study_id": "b-linear",
+    "dataset_id": "d-norman",
+    "unit": "Pair identity",
+    "train": "All 100 measured constituent singles plus 62 combination conditions as reported",
+    "test": "62 held-out pair-condition scoring rows per split in the Figure 1a archive, labeled validation or test",
+    "pretraining": "Depends on model and pretraining corpus",
+    "resource": "https://github.com/const-ae/linear_perturbation_prediction-Paper/tree/bfa6eee"
+  },
+  {
+    "evaluation_id": "x-linear-adamson",
+    "study_id": "b-linear",
+    "dataset_id": "d-adamson",
+    "unit": "Single-target identity",
+    "train": "Test target excluded from supervised training",
+    "test": "73 perturbations in the common scored subset in Methods. The Figure 2a archive contains 48 condition-by-split rows per method across the displayed partitions.",
+    "pretraining": "Depends on model and pretraining corpus",
+    "resource": "https://github.com/const-ae/linear_perturbation_prediction-Paper/tree/bfa6eee"
+  },
+  {
+    "evaluation_id": "x-linear-k562",
+    "study_id": "b-linear",
+    "dataset_id": "d-replogle-k562-essential",
+    "unit": "Single-target identity",
+    "train": "Test target excluded from supervised training",
+    "test": "398 perturbations in the common scored subset in Methods. The Figure 2a archive contains 262 condition-by-split rows per method across the displayed partitions.",
+    "pretraining": "Depends on model and pretraining corpus",
+    "resource": "https://github.com/const-ae/linear_perturbation_prediction-Paper/tree/bfa6eee"
+  },
+  {
+    "evaluation_id": "x-linear-rpe",
+    "study_id": "b-linear",
+    "dataset_id": "d-replogle-rpe",
+    "unit": "Single-target identity",
+    "train": "Test target excluded from supervised training",
+    "test": "629 perturbations in the common scored subset in Methods. The Figure 2a archive contains 413 condition-by-split rows per method across the displayed partitions.",
+    "pretraining": "Depends on model and pretraining corpus",
+    "resource": "https://github.com/const-ae/linear_perturbation_prediction-Paper/tree/bfa6eee"
+  },
+  {
+    "evaluation_id": "x-systema-norman",
+    "study_id": "b-systema",
+    "dataset_id": "d-norman",
+    "unit": "Pair identity",
+    "train": "Neither of the constituent single-target perturbations appears in supervised training",
+    "test": "Pair identity held out in this training-coverage stratum",
+    "pretraining": "Depends on model",
+    "resource": "https://github.com/mlbio-epfl/systema"
+  },
+  {
+    "evaluation_id": "x-systema-norman-1-seen",
+    "study_id": "b-systema",
+    "dataset_id": "d-norman",
+    "unit": "Pair identity",
+    "train": "One of the constituent single-target perturbations appears in supervised training",
+    "test": "Pair identity held out in this training-coverage stratum",
+    "pretraining": "Depends on model",
+    "resource": "https://github.com/mlbio-epfl/systema"
+  },
+  {
+    "evaluation_id": "x-systema-norman-2-seen",
+    "study_id": "b-systema",
+    "dataset_id": "d-norman",
+    "unit": "Pair identity",
+    "train": "Both of the constituent single-target perturbations appears in supervised training",
+    "test": "Pair identity held out in this training-coverage stratum",
+    "pretraining": "Depends on model",
+    "resource": "https://github.com/mlbio-epfl/systema"
+  },
+  {
+    "evaluation_id": "x-atlas-kang-lodo",
+    "study_id": "b-atlas-kang",
+    "dataset_id": "d-kang-geo-batch2",
+    "unit": "Donor code ind in the GEO cell metadata",
+    "train": "Other seven donors, both experimental arms",
+    "test": "Held-out donor with pre-observed matched untreated cells. Treated cells provide the observed endpoint for scoring.",
+    "pretraining": "No pretrained weights in this run",
+    "resource": null
+  },
+  {
+    "evaluation_id": "x-perturbnet-sciplex",
+    "study_id": "b-perturbnet-sciplex",
+    "dataset_id": "d-sciplex3",
+    "unit": "Compound identity",
+    "train": "Responses of observed compounds with dose and cell-line covariates. Compound features condition inference.",
+    "test": "Response conditions for held-out compounds in five train–test splits reported by Yu et al.",
+    "pretraining": "The paper uses pretrained chemical representations. Corpus overlap is a separate source of information.",
+    "resource": null
+  },
+  {
+    "evaluation_id": "x-scpram-pbmc",
+    "study_id": "b-scpram-pbmc",
+    "dataset_id": "d-kang",
+    "unit": "Cell type across experimental conditions",
+    "train": "Treatment response information from the other observed cell types.",
+    "test": "Predict the held-out cell type from its control profile. Its treated profile is the evaluation target.",
+    "pretraining": "VAE fitted in the source workflow",
+    "resource": null
+  }
+]
