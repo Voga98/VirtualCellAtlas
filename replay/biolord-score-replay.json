@@ -2,7 +2,7 @@
   "analysis": "Re-tabulation of published point estimates",
   "source_url": "https://doi.org/10.1038/s41587-023-02079-x",
   "source_locator": "Results on genetic perturbation prediction; Supplementary Note 3",
-  "catalog_version": "1.6.0",
+  "catalog_version": "1.6.1",
   "calculation": "GEARS minus biolord separately in each reported stratum",
   "input_resolution": "Two-decimal point estimates in the article text",
   "paired_strata": [

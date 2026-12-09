@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "Virtual Cell Atlas",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "date": "2026-12-09",
     "status": "Mature local edition",
     "coverage": "The atlas catalogs literature-linked methods, original data studies and task-level evaluations. Workflow records include stage-specific inputs and evidence. Benchmark pages show the evaluation and its source.",

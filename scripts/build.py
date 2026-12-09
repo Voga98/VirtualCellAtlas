@@ -41,6 +41,8 @@ def build_outputs():
     outputs['CITATION.cff'] = (ROOT / 'CITATION.cff').read_bytes()
     outputs['licenses.md'] = (ROOT / 'LICENSES.md').read_bytes()
     outputs['source-audit.json'] = (ROOT / 'data/source-audit.json').read_bytes()
+    protocol = 'Predictive-Evidence-Assessment-Protocol.md'
+    outputs[protocol] = (design / protocol).read_bytes()
     for table in TABLES:
         outputs[f'{table}.csv'] = csv_bytes(data[table])
     outputs['split-contexts.json'] = json_text([

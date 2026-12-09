@@ -1,13 +1,13 @@
 # Licenses and source credits · 许可证与出处
 
-**Virtual Cell Atlas v1.6.0** · © 2026 zhang jingcheng
+**Virtual Cell Atlas v1.6.1** · © 2026 zhang jingcheng
 
 ## Atlas materials · 图谱原创内容
 
 | Material | License |
 | --- | --- |
-| Original site, build and validation code, tests, benchmark scripts and schemas | MIT. The full text is in the repository’s LICENSE file. [Source](https://github.com/Voga98/VirtualCellAtlas/blob/v1.6.0/LICENSE) |
-| Original catalog selection and organization, summaries, translations, explanatory guides, Atlas-created split and benchmark outputs | Creative Commons Attribution 4.0 International. Attribute Virtual Cell Atlas v1.6.0 to zhang jingcheng and cite the release. [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode) |
+| Original site, build and validation code, tests, benchmark scripts and schemas | MIT. The full text is in the repository’s LICENSE file. [Source](https://github.com/Voga98/VirtualCellAtlas/blob/v1.6.1/LICENSE) |
+| Original catalog selection and organization, summaries, translations, explanatory guides, Atlas-created split and benchmark outputs | Creative Commons Attribution 4.0 International. Attribute Virtual Cell Atlas v1.6.1 to zhang jingcheng and cite the release. [CC BY 4.0 legal code](https://creativecommons.org/licenses/by/4.0/legalcode) |
 
 第三方来源字段保留出处与各自适用条款。目录同时提供原始研究的引用、DOI 或数据库登录号。
 

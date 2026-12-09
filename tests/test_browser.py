@@ -10,6 +10,7 @@ from playwright.sync_api import expect, sync_playwright
 
 DOCS = Path(__file__).resolve().parents[1] / 'docs'
 HOME = (DOCS / 'index.html').as_uri()
+PROTOCOL = 'Predictive-Evidence-Assessment-Protocol.md'
 
 
 def run(browser):
@@ -166,9 +167,11 @@ def run(browser):
         page.get_by_role('link', name='Download version history').click()
     assert history.value.path().read_bytes() == (DOCS / 'changelog.md').read_bytes()
     for name, file in (('Download citation', 'CITATION.cff'),
-                       ('Licenses and source credits', 'licenses.md')):
+                       ('Licenses and source credits', 'licenses.md'),
+                       ('Predictive Evidence Assessment Protocol (Markdown)', PROTOCOL)):
         with page.expect_download() as release_file:
             page.get_by_role('link', name=name, exact=True).click()
+        assert release_file.value.suggested_filename == file
         assert release_file.value.path().read_bytes() == (DOCS / file).read_bytes()
     with page.expect_download() as download:
         page.get_by_role('link', name='Complete catalog (JSON)', exact=True).click()
@@ -284,6 +287,10 @@ def run_bilingual(browser):
     with page.expect_download() as download:
         page.get_by_role('link', name='划分清单规范（JSON）').click()
     assert download.value.path().read_bytes() == (DOCS / 'split.schema.json').read_bytes()
+    with page.expect_download() as protocol:
+        page.get_by_role('link', name='预测证据评价表（Markdown）', exact=True).click()
+    assert protocol.value.suggested_filename == PROTOCOL
+    assert protocol.value.path().read_bytes() == (DOCS / PROTOCOL).read_bytes()
 
     page.set_viewport_size({'width': 360, 'height': 800})
     for anchor in ['', '#database', '#analysis', '#models', '#datasets', '#finder', '#map', '#lab/calibration', '#evaluations/x-atlas-kang-lodo', '#release']:

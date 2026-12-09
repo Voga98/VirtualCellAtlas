@@ -1,5 +1,10 @@
 # Version history
 
+## 1.6.1 · 2026-12-09
+
+- Added the bilingual Predictive Evidence Assessment Protocol (Markdown) to Resources and the offline release.
+- The atlas opens in English on the first visit and remembers the selected language.
+
 ## 1.6.0 · 2026-12-09
 
 - Published the bilingual research resource with versioned citation metadata, source credits, reuse licenses and reproducible checks.

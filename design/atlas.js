@@ -642,6 +642,7 @@
           <a class="button" href="changelog.md" download>${show('Download version history')}</a></div></section>
       <div class="two-col section">${panel('Catalog', downloads(files))}
         ${panel('Benchmark downloads', downloads({
+          'Predictive-Evidence-Assessment-Protocol.md': 'Predictive Evidence Assessment Protocol (Markdown)',
           ...Object.fromEntries(Object.entries(artifacts).map(([file, label]) => ['replay/' + file, label])),
           'split.schema.json': 'Split manifest schema (JSON)',
           [`replay/benchmark-guide.${AtlasLocale.language}.md`]: 'Reproduction guide',

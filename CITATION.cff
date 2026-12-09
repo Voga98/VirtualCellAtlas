@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Cite this version of Virtual Cell Atlas and the primary sources used in your research."
 title: "Virtual Cell Atlas"
 type: dataset
-version: "1.6.0"
+version: "1.6.1"
 date-released: "2026-12-09"
 authors:
   - family-names: "zhang"
